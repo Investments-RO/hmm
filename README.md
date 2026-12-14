@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="MARKETS.md">Seven market replays</a>　 / 　<a href="data/README.md">Price data</a>　 / 　<a href="study/README.md">Methods &amp; code</a>　 / 　<a href="results/README.md">Results</a>
+  <a href="MARKETS.md">Seven market replays</a>　 / 　<a href="data/README.md">Price data</a>　 / 　<a href="study/README.md">Methods &amp; code</a>　 / 　<a href="results/README.md">Results</a>　 / 　<a href="https://marianvasile.com/">Marian Vasile ↗</a>
 </p>
 
 # Can yesterday’s market tell us what comes next?
@@ -150,4 +150,4 @@ The results apply to the online adaptations in this repository. Implementations 
 
 **[Download the price data](data/README.md)** · [Individual checks](results/individual.html) · [C++ and Python](study/README.md) · [Figures](figures/) · [Earlier mixed-data study](archive/README.md)
 
-Investments-RO　 / 　Quantitative Research　 / 　December 14, 2026
+Investments-RO　 / 　Quantitative Research　 / 　December 14, 2026　 / 　[marianvasile.com](https://marianvasile.com/)
