@@ -1,0 +1,2306 @@
+[
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-01-01_to_2023-01-31.parquet",
+    "md5": "18f717d45285f9253fa5ef8e58beb73d",
+    "rows": 5759,
+    "first": 1672700400,
+    "last": 1675209300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-02-01_to_2023-02-28.parquet",
+    "md5": "b10c00219ea391392f342a8fdcd67948",
+    "rows": 5472,
+    "first": 1675209600,
+    "last": 1677628500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-03-01_to_2023-03-31.parquet",
+    "md5": "f91a771d6f6c0f70ae674614d5d0655a",
+    "rows": 6333,
+    "first": 1677628800,
+    "last": 1680296100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-04-01_to_2023-04-30.parquet",
+    "md5": "18b0d46bf270c39ef49b5e8847fc5e49",
+    "rows": 5435,
+    "first": 1680472800,
+    "last": 1682898900
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-05-01_to_2023-05-31.parquet",
+    "md5": "12b4872d5c3e7e5973a5eb360032cad8",
+    "rows": 6295,
+    "first": 1682899200,
+    "last": 1685577300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-06-01_to_2023-06-30.parquet",
+    "md5": "12a158f600471466d5ceea77c171af6d",
+    "rows": 5994,
+    "first": 1685577600,
+    "last": 1688158500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-07-01_to_2023-07-31.parquet",
+    "md5": "b184030c849fb0e7431ea061374e6188",
+    "rows": 5714,
+    "first": 1688335200,
+    "last": 1690847700
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-08-01_to_2023-08-31.parquet",
+    "md5": "4a199414664ff4de3e0c3979e3755228",
+    "rows": 6342,
+    "first": 1690848000,
+    "last": 1693526100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-09-01_to_2023-09-30.parquet",
+    "md5": "ce03e7517068727fbe509381d40127ca",
+    "rows": 5711,
+    "first": 1693526400,
+    "last": 1696020900
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-10-01_to_2023-10-31.parquet",
+    "md5": "e207dfb4fa8654f3a62ea3b66733a82c",
+    "rows": 6093,
+    "first": 1696197600,
+    "last": 1698796500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-11-01_to_2023-11-30.parquet",
+    "md5": "913bc92c59728dc0029a74afc22ae20a",
+    "rows": 5951,
+    "first": 1698796800,
+    "last": 1701388500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2023-12-01_to_2023-12-31.parquet",
+    "md5": "8060c49dfac4a0698de8760ef95882a1",
+    "rows": 5479,
+    "first": 1701388800,
+    "last": 1703886900
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-01-01_to_2024-01-31.parquet",
+    "md5": "b7e8760ceea0a4eaed3af4507f0047f6",
+    "rows": 6028,
+    "first": 1704150000,
+    "last": 1706745300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-02-01_to_2024-02-29.parquet",
+    "md5": "054693b5c55c6e572af6e9b692a1f697",
+    "rows": 5714,
+    "first": 1706745600,
+    "last": 1709250900
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-03-01_to_2024-03-31.parquet",
+    "md5": "8efd6e990d3a2d3871e6affdb9098152",
+    "rows": 5518,
+    "first": 1709251200,
+    "last": 1711929300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-04-01_to_2024-04-30.parquet",
+    "md5": "d54817ea61ffe4d386a0fb177a252e3b",
+    "rows": 6067,
+    "first": 1711929600,
+    "last": 1714521300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-05-01_to_2024-05-31.parquet",
+    "md5": "1452ba19cb8e6b2e8124902fb5d6cc2e",
+    "rows": 6239,
+    "first": 1714521600,
+    "last": 1717188900
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-06-01_to_2024-06-30.parquet",
+    "md5": "f6ef851708258f1a5b7f77288d724412",
+    "rows": 5484,
+    "first": 1717365600,
+    "last": 1719791700
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-07-01_to_2024-07-31.parquet",
+    "md5": "50ff6c331ecfb5c5996992b83104bc9c",
+    "rows": 6222,
+    "first": 1719792000,
+    "last": 1722470100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-08-01_to_2024-08-31.parquet",
+    "md5": "24535551b6e297e15c15f13b321b21d4",
+    "rows": 6048,
+    "first": 1722470400,
+    "last": 1725051300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-09-01_to_2024-09-30.parquet",
+    "md5": "a4059186ad2c96be5281779f9c677fd6",
+    "rows": 5772,
+    "first": 1725228000,
+    "last": 1727740500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-10-01_to_2024-10-31.parquet",
+    "md5": "0f38ae5952c3762207c77a6f0869be9e",
+    "rows": 6347,
+    "first": 1727740800,
+    "last": 1730418900
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-11-01_to_2024-11-30.parquet",
+    "md5": "71e64b5e82fc820ea0add10961fb4251",
+    "rows": 5678,
+    "first": 1730419200,
+    "last": 1732903800
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2024-12-01_to_2024-12-31.parquet",
+    "md5": "35ad84eb1db0b0dde2ed43bec3b08f48",
+    "rows": 5741,
+    "first": 1733094000,
+    "last": 1735682100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-01-01_to_2025-01-31.parquet",
+    "md5": "553a01d7f6022cd871b432b8db508c8f",
+    "rows": 5934,
+    "first": 1735772400,
+    "last": 1738360500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-02-01_to_2025-02-28.parquet",
+    "md5": "5b55a7e4e3ac53b71e4e01abb294220d",
+    "rows": 5471,
+    "first": 1738537200,
+    "last": 1740779700
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-03-01_to_2025-03-31.parquet",
+    "md5": "cb698ca34e3d8e37703356eba439bd62",
+    "rows": 5820,
+    "first": 1740956400,
+    "last": 1743465300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-04-01_to_2025-04-30.parquet",
+    "md5": "dd9332f40636353fac16c1cbfe7cf551",
+    "rows": 5795,
+    "first": 1743465600,
+    "last": 1746057300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-05-01_to_2025-05-31.parquet",
+    "md5": "f3f2f12785956b9f0780dea876b4a2af",
+    "rows": 6000,
+    "first": 1746057600,
+    "last": 1748638500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-06-01_to_2025-06-30.parquet",
+    "md5": "77ec9f92c1a2adf844d8b83503c40496",
+    "rows": 5772,
+    "first": 1748815200,
+    "last": 1751327700
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-07-01_to_2025-07-31.parquet",
+    "md5": "f1d25dd75160fa98ede3693c63658f87",
+    "rows": 6252,
+    "first": 1751328000,
+    "last": 1754006100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-08-01_to_2025-08-31.parquet",
+    "md5": "18d1f32bf8c02a7c4fa9b6ff7f46e98e",
+    "rows": 5796,
+    "first": 1754006400,
+    "last": 1756684500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-09-01_to_2025-09-30.parquet",
+    "md5": "2de6dd3220f6def4105b1c8d7494ca7b",
+    "rows": 6023,
+    "first": 1756684800,
+    "last": 1759276500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-10-01_to_2025-10-31.parquet",
+    "md5": "c1d07b5d9545c56762487676c5a0cbb9",
+    "rows": 6324,
+    "first": 1759276800,
+    "last": 1761944100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-11-01_to_2025-11-30.parquet",
+    "md5": "30afb7a483c5c25fa8a7bb0587788278",
+    "rows": 5311,
+    "first": 1762124400,
+    "last": 1764546900
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2025-12-01_to_2025-12-31.parquet",
+    "md5": "595e8c31943ba07e6285a35e404e72ac",
+    "rows": 6014,
+    "first": 1764547200,
+    "last": 1767218100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-01-01_to_2026-01-31.parquet",
+    "md5": "71c48a3a03e9e60d2afd8683689c9f59",
+    "rows": 5746,
+    "first": 1767308400,
+    "last": 1769810100
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-02-01_to_2026-02-28.parquet",
+    "md5": "23d08bcddce7911dfb69b38ec69e80e3",
+    "rows": 5472,
+    "first": 1769986800,
+    "last": 1772229300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-03-01_to_2026-03-31.parquet",
+    "md5": "467f8db3f37f3522250da1feed2aad88",
+    "rows": 6096,
+    "first": 1772406000,
+    "last": 1775001300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-04-01_to_2026-04-30.parquet",
+    "md5": "2673dec1e8e7725139b34bf1277aa29c",
+    "rows": 5979,
+    "first": 1775001600,
+    "last": 1777593300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-05-01_to_2026-05-31.parquet",
+    "md5": "6bf36737beaabc31df9b82eaa5ad9f28",
+    "rows": 5748,
+    "first": 1777593600,
+    "last": 1780271700
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-06-01_to_2026-06-30.parquet",
+    "md5": "2c010b578a19e7f052261ee315fb6f37",
+    "rows": 6024,
+    "first": 1780272000,
+    "last": 1782863700
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-07-01_to_2026-07-31.parquet",
+    "md5": "549df7fa4780f52524872d00989ad1d8",
+    "rows": 6276,
+    "first": 1782864000,
+    "last": 1785531300
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-08-01_to_2026-08-31.parquet",
+    "md5": "726117ca3d788f4433c75c29da3a4054",
+    "rows": 5820,
+    "first": 1785708000,
+    "last": 1788220500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-09-01_to_2026-09-30.parquet",
+    "md5": "3ce446c379d52ca8d92941bde08ccd31",
+    "rows": 6024,
+    "first": 1788220800,
+    "last": 1790812500
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-10-01_to_2026-10-31.parquet",
+    "md5": "8300857d41be843e0fe7552325f39e47",
+    "rows": 6048,
+    "first": 1790812800,
+    "last": 1793393700
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-11-01_to_2026-11-30.parquet",
+    "md5": "afcfc4a15391b1a9fa7d2afad0912b75",
+    "rows": 5532,
+    "first": 1793574000,
+    "last": 1796024400
+  },
+  {
+    "symbol": "US500",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_SPX500USD_US-SPX-500/resolve/858ce41bd2a2111d44cccc12f6cb0763bc2d80a4/5/OANDA_SPX500USD_US-SPX-500_5_2026-12-01_to_2026-12-31.parquet",
+    "md5": "675663e39102aba0f7a48f762038170d",
+    "rows": 2472,
+    "first": 1796083200,
+    "last": 1797026100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-01-01_to_2023-01-31.parquet",
+    "md5": "c8b938f1d0ff38d63e2fe8bc188c4933",
+    "rows": 5761,
+    "first": 1672700400,
+    "last": 1675209300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-02-01_to_2023-02-28.parquet",
+    "md5": "323bb4b0bd1aea38086a324e1a2d6aeb",
+    "rows": 5473,
+    "first": 1675209600,
+    "last": 1677628500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-03-01_to_2023-03-31.parquet",
+    "md5": "da45f6530bfe23b2ca79825a17f89a78",
+    "rows": 6335,
+    "first": 1677628800,
+    "last": 1680296100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-04-01_to_2023-04-30.parquet",
+    "md5": "8b57e83be77674294ff0af4393912946",
+    "rows": 5442,
+    "first": 1680472800,
+    "last": 1682898900
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-05-01_to_2023-05-31.parquet",
+    "md5": "855e37bd73c523c8570fac788027761f",
+    "rows": 6296,
+    "first": 1682899200,
+    "last": 1685577300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-06-01_to_2023-06-30.parquet",
+    "md5": "66262059c51765ac9770c5b8de62272e",
+    "rows": 5997,
+    "first": 1685577600,
+    "last": 1688158500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-07-01_to_2023-07-31.parquet",
+    "md5": "c6f4022d2e34edcc112d5ccc1d8df081",
+    "rows": 5711,
+    "first": 1688335200,
+    "last": 1690847400
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-08-01_to_2023-08-31.parquet",
+    "md5": "dc9c8c3a426e05daffea6c690c10aa7b",
+    "rows": 6343,
+    "first": 1690848000,
+    "last": 1693526100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-09-01_to_2023-09-30.parquet",
+    "md5": "31413b24f8149a3abc20d27fe03c0dc1",
+    "rows": 5708,
+    "first": 1693526400,
+    "last": 1696020900
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-10-01_to_2023-10-31.parquet",
+    "md5": "f24b94ddbd3e769768c7f360dcc83209",
+    "rows": 6093,
+    "first": 1696197600,
+    "last": 1698796500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-11-01_to_2023-11-30.parquet",
+    "md5": "1337c68555156c3f3bd51d938410cd4a",
+    "rows": 5943,
+    "first": 1698796800,
+    "last": 1701388500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2023-12-01_to_2023-12-31.parquet",
+    "md5": "cae9002722da0956d8f2cb8536771a0b",
+    "rows": 5476,
+    "first": 1701388800,
+    "last": 1703886900
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-01-01_to_2024-01-31.parquet",
+    "md5": "93e1260f0220176283ff1e232da4abed",
+    "rows": 6034,
+    "first": 1704150000,
+    "last": 1706745300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-02-01_to_2024-02-29.parquet",
+    "md5": "90e209fac3ceef58d42714d7d6197565",
+    "rows": 5748,
+    "first": 1706745600,
+    "last": 1709250900
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-03-01_to_2024-03-31.parquet",
+    "md5": "2e4484bf18392d402df428657891ea93",
+    "rows": 5532,
+    "first": 1709251200,
+    "last": 1711929300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-04-01_to_2024-04-30.parquet",
+    "md5": "50d27d620654d647631c6d5c67902fbd",
+    "rows": 6072,
+    "first": 1711929600,
+    "last": 1714521300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-05-01_to_2024-05-31.parquet",
+    "md5": "f12063b2d3b175e1cea57036d465caf6",
+    "rows": 6275,
+    "first": 1714521600,
+    "last": 1717188900
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-06-01_to_2024-06-30.parquet",
+    "md5": "d0818971ad1d3b12469a136373c43ad7",
+    "rows": 5496,
+    "first": 1717365600,
+    "last": 1719791700
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-07-01_to_2024-07-31.parquet",
+    "md5": "aba3f55ed840248800d141e0c3dac806",
+    "rows": 6255,
+    "first": 1719792000,
+    "last": 1722470100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-08-01_to_2024-08-31.parquet",
+    "md5": "deb914d47c144d9978b5f29168b35d8c",
+    "rows": 6048,
+    "first": 1722470400,
+    "last": 1725051300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-09-01_to_2024-09-30.parquet",
+    "md5": "ae48a9ae3fcb9d32d5a4fc904ced3f2b",
+    "rows": 5772,
+    "first": 1725228000,
+    "last": 1727740500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-10-01_to_2024-10-31.parquet",
+    "md5": "52ef593bbf38bdfd78167488bf275005",
+    "rows": 6348,
+    "first": 1727740800,
+    "last": 1730418900
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-11-01_to_2024-11-30.parquet",
+    "md5": "2114b843246cfe4a6084b13d777a4b6e",
+    "rows": 5679,
+    "first": 1730419200,
+    "last": 1732903800
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2024-12-01_to_2024-12-31.parquet",
+    "md5": "e099216d7ed7d1c4169cf6a6c39f254b",
+    "rows": 5751,
+    "first": 1733094000,
+    "last": 1735682100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-01-01_to_2025-01-31.parquet",
+    "md5": "56a956ba72595ff6b73ddab023cbbe2f",
+    "rows": 5934,
+    "first": 1735772400,
+    "last": 1738360500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-02-01_to_2025-02-28.parquet",
+    "md5": "6860eb83bb16519083b3b00c460fdcfa",
+    "rows": 5472,
+    "first": 1738537200,
+    "last": 1740779700
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-03-01_to_2025-03-31.parquet",
+    "md5": "e8e8eb31d8b2d40070a0eb27cfbc8729",
+    "rows": 5820,
+    "first": 1740956400,
+    "last": 1743465300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-04-01_to_2025-04-30.parquet",
+    "md5": "8bbf2fb2e3d539b95fecbbc1387af2a6",
+    "rows": 5795,
+    "first": 1743465600,
+    "last": 1746057300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-05-01_to_2025-05-31.parquet",
+    "md5": "2f7ac49e552bbd29de0a6441797d2541",
+    "rows": 6000,
+    "first": 1746057600,
+    "last": 1748638500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-06-01_to_2025-06-30.parquet",
+    "md5": "48c9f30826c3d458f2d36c542d9dbd15",
+    "rows": 5772,
+    "first": 1748815200,
+    "last": 1751327700
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-07-01_to_2025-07-31.parquet",
+    "md5": "d098ba3c79e4db7f4591d9718531060d",
+    "rows": 6255,
+    "first": 1751328000,
+    "last": 1754006100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-08-01_to_2025-08-31.parquet",
+    "md5": "f96ccdd9ce274771b1e24eed905d53ca",
+    "rows": 5796,
+    "first": 1754006400,
+    "last": 1756684500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-09-01_to_2025-09-30.parquet",
+    "md5": "c76cf3b88cbd3cbb92195056dd110392",
+    "rows": 6024,
+    "first": 1756684800,
+    "last": 1759276500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-10-01_to_2025-10-31.parquet",
+    "md5": "e71553cc07f3b76ef76d405ed43dc7cf",
+    "rows": 6324,
+    "first": 1759276800,
+    "last": 1761944100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-11-01_to_2025-11-30.parquet",
+    "md5": "c3f38e15a229180256dc67d201578643",
+    "rows": 5310,
+    "first": 1762124400,
+    "last": 1764546900
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2025-12-01_to_2025-12-31.parquet",
+    "md5": "0ff650b13b683ea0df3435ae1191150f",
+    "rows": 6015,
+    "first": 1764547200,
+    "last": 1767218100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-01-01_to_2026-01-31.parquet",
+    "md5": "8c10e305db66ab258b5aa97a30d726df",
+    "rows": 5748,
+    "first": 1767308400,
+    "last": 1769810100
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-02-01_to_2026-02-28.parquet",
+    "md5": "92d90f76a51b9f5337148a55ee421514",
+    "rows": 5472,
+    "first": 1769986800,
+    "last": 1772229300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-03-01_to_2026-03-31.parquet",
+    "md5": "cbdbd68cf033c26cb23b04e9cd4fce1d",
+    "rows": 6096,
+    "first": 1772406000,
+    "last": 1775001300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-04-01_to_2026-04-30.parquet",
+    "md5": "c5607e0352e667576ddac879672e1e7e",
+    "rows": 5979,
+    "first": 1775001600,
+    "last": 1777593300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-05-01_to_2026-05-31.parquet",
+    "md5": "b494f8d4a8a816a36c1a60c1360c5df7",
+    "rows": 5748,
+    "first": 1777593600,
+    "last": 1780271700
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-06-01_to_2026-06-30.parquet",
+    "md5": "b656a457e142cca85400134569f167c2",
+    "rows": 6024,
+    "first": 1780272000,
+    "last": 1782863700
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-07-01_to_2026-07-31.parquet",
+    "md5": "0a6887ade9e5d8e1f9ea127b34f27c87",
+    "rows": 6276,
+    "first": 1782864000,
+    "last": 1785531300
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-08-01_to_2026-08-31.parquet",
+    "md5": "3456937a2171e7e96daff7f8144b63bc",
+    "rows": 5820,
+    "first": 1785708000,
+    "last": 1788220500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-09-01_to_2026-09-30.parquet",
+    "md5": "2cd87bb1564894d3a77df4f88bcc1185",
+    "rows": 6024,
+    "first": 1788220800,
+    "last": 1790812500
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-10-01_to_2026-10-31.parquet",
+    "md5": "2702dc1d4965942476e11ae49b0978ae",
+    "rows": 6048,
+    "first": 1790812800,
+    "last": 1793393700
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-11-01_to_2026-11-30.parquet",
+    "md5": "14678ecf4c8e5fa86041ef5e44494ac9",
+    "rows": 5540,
+    "first": 1793574000,
+    "last": 1796026800
+  },
+  {
+    "symbol": "US30",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_US30USD_US-Wall-St-30/resolve/3e7221c222b9ea0e1b11f0e99c7d8380205a844a/5/OANDA_US30USD_US-Wall-St-30_5_2026-12-01_to_2026-12-31.parquet",
+    "md5": "84caa4c7c9b262ae835bd83d5c077680",
+    "rows": 2424,
+    "first": 1796083200,
+    "last": 1797011700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-01-01_to_2023-01-31.parquet",
+    "md5": "62a27f6b9e519bdfe4ed8758c3073512",
+    "rows": 5461,
+    "first": 1672618500,
+    "last": 1675198500
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-02-01_to_2023-02-28.parquet",
+    "md5": "4bf2f4dd9be5745b792e162d637c3ade",
+    "rows": 4978,
+    "first": 1675210500,
+    "last": 1677617700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-03-01_to_2023-03-31.parquet",
+    "md5": "9f03441ee36d865b0834ec0df15eeac7",
+    "rows": 5665,
+    "first": 1677629700,
+    "last": 1680292500
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-04-01_to_2023-04-30.parquet",
+    "md5": "9c739c8a49de633683f13b9b9de20980",
+    "rows": 4265,
+    "first": 1680480900,
+    "last": 1682711700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-05-01_to_2023-05-31.parquet",
+    "md5": "1e74db7ee86903d2be4d67bf0b938404",
+    "rows": 5212,
+    "first": 1682986500,
+    "last": 1685562900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-06-01_to_2023-06-30.parquet",
+    "md5": "58bbd3e7ebd77e4e6535bb61ce4f5d1e",
+    "rows": 5212,
+    "first": 1685578500,
+    "last": 1688154900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-07-01_to_2023-07-31.parquet",
+    "md5": "0f1467dda95c721f2562a64b24b9f2c3",
+    "rows": 4970,
+    "first": 1688343300,
+    "last": 1690833300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-08-01_to_2023-08-31.parquet",
+    "md5": "a256aa883dfe14acff8df9b83a5d4f7c",
+    "rows": 5450,
+    "first": 1690848900,
+    "last": 1693511700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-09-01_to_2023-09-30.parquet",
+    "md5": "8d4086f617527a14b3b01cef40ec1614",
+    "rows": 4977,
+    "first": 1693527300,
+    "last": 1696017300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-10-01_to_2023-10-31.parquet",
+    "md5": "43e8617da09b31cc5db4c0637b2e9e94",
+    "rows": 5235,
+    "first": 1696205700,
+    "last": 1698785700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-11-01_to_2023-11-30.parquet",
+    "md5": "deec553d83baa66b0a259d0ec6d548f5",
+    "rows": 5472,
+    "first": 1698797700,
+    "last": 1701377700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2023-12-01_to_2023-12-31.parquet",
+    "md5": "e9310088fb9cfd086e5f300735fd439b",
+    "rows": 4729,
+    "first": 1701389700,
+    "last": 1703883300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-01-01_to_2024-01-31.parquet",
+    "md5": "7d6c531d32070536462c47631a9ee04a",
+    "rows": 5475,
+    "first": 1704154500,
+    "last": 1706734500
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-02-01_to_2024-02-29.parquet",
+    "md5": "368e0694350099083b53dca804b8b84b",
+    "rows": 5218,
+    "first": 1706746500,
+    "last": 1709240100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-03-01_to_2024-03-31.parquet",
+    "md5": "d36bc2feb9eaff5febb4b8349d602698",
+    "rows": 4975,
+    "first": 1709252100,
+    "last": 1711659300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-04-01_to_2024-04-30.parquet",
+    "md5": "befa630a85fad69834b28bde73f34c94",
+    "rows": 4973,
+    "first": 1712016900,
+    "last": 1714506900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-05-01_to_2024-05-31.parquet",
+    "md5": "08ad99c52963aee2cd55c7b8a9089791",
+    "rows": 5209,
+    "first": 1714608900,
+    "last": 1717185300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-06-01_to_2024-06-30.parquet",
+    "md5": "03c1fc56ee73f2e9566c791b95944626",
+    "rows": 4726,
+    "first": 1717373700,
+    "last": 1719604500
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-07-01_to_2024-07-31.parquet",
+    "md5": "cf4edf74636132b9a72201c0d2f522ec",
+    "rows": 5441,
+    "first": 1719792900,
+    "last": 1722455700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-08-01_to_2024-08-31.parquet",
+    "md5": "c3d142ed7f09858fee4660dba06db30e",
+    "rows": 5210,
+    "first": 1722471300,
+    "last": 1725047700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-09-01_to_2024-09-30.parquet",
+    "md5": "ea7a83bc3ba49d863fa78774de9feb49",
+    "rows": 4976,
+    "first": 1725236100,
+    "last": 1727726100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-10-01_to_2024-10-31.parquet",
+    "md5": "88d4aa1bec377a0a7b89c9a59364448b",
+    "rows": 5499,
+    "first": 1727741700,
+    "last": 1730408100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-11-01_to_2024-11-30.parquet",
+    "md5": "c7ff89c93dbedb340a3328d09f9f13c4",
+    "rows": 5229,
+    "first": 1730420100,
+    "last": 1732913700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2024-12-01_to_2024-12-31.parquet",
+    "md5": "448a230233ae65c595023076cfb1a755",
+    "rows": 4482,
+    "first": 1733098500,
+    "last": 1735592100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-01-01_to_2025-01-31.parquet",
+    "md5": "1f37c3eaf5b833b8159039f56dff23a3",
+    "rows": 5472,
+    "first": 1735776900,
+    "last": 1738356900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-02-01_to_2025-02-28.parquet",
+    "md5": "6389120851cb0fd514ee87c8d450165a",
+    "rows": 4979,
+    "first": 1738541700,
+    "last": 1740776100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-03-01_to_2025-03-31.parquet",
+    "md5": "efcddc6f0d26698496eb80ca0a98c617",
+    "rows": 5211,
+    "first": 1740960900,
+    "last": 1743450900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-04-01_to_2025-04-30.parquet",
+    "md5": "d16306edea2aa888b10006f16b31aeab",
+    "rows": 4737,
+    "first": 1743466500,
+    "last": 1746042900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-05-01_to_2025-05-31.parquet",
+    "md5": "ece23634c824349445bf5b6a9efa5c43",
+    "rows": 4975,
+    "first": 1746144900,
+    "last": 1748634900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-06-01_to_2025-06-30.parquet",
+    "md5": "106c154f8c86a7d60a986504902599a3",
+    "rows": 4976,
+    "first": 1748823300,
+    "last": 1751313300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-07-01_to_2025-07-31.parquet",
+    "md5": "edf23c215aafa446f66d434444a775a8",
+    "rows": 5450,
+    "first": 1751328900,
+    "last": 1753991700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-08-01_to_2025-08-31.parquet",
+    "md5": "a19acd8a04f345f5405fc96bca705cee",
+    "rows": 4971,
+    "first": 1754007300,
+    "last": 1756497300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-09-01_to_2025-09-30.parquet",
+    "md5": "c76b868df009e34ac9cee13a14429a8d",
+    "rows": 5211,
+    "first": 1756685700,
+    "last": 1759262100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-10-01_to_2025-10-31.parquet",
+    "md5": "0dc191d716298e7eaccecb0283c7db4b",
+    "rows": 5511,
+    "first": 1759277700,
+    "last": 1761944100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-11-01_to_2025-11-30.parquet",
+    "md5": "ed16685869057bd19f89b933f591bad1",
+    "rows": 4971,
+    "first": 1762128900,
+    "last": 1764363300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2025-12-01_to_2025-12-31.parquet",
+    "md5": "ca2df449ac9bed8a4a96732f4cdeeb58",
+    "rows": 4728,
+    "first": 1764548100,
+    "last": 1767128100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-01-01_to_2026-01-31.parquet",
+    "md5": "be885288449a34e0a8aa6a71a868f3a0",
+    "rows": 5229,
+    "first": 1767312900,
+    "last": 1769806500
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-02-01_to_2026-02-28.parquet",
+    "md5": "47f2dd09add88f08c379c8aabed72d42",
+    "rows": 4978,
+    "first": 1769991300,
+    "last": 1772225700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-03-01_to_2026-03-31.parquet",
+    "md5": "6ea6ba39366624ffcda8e34e20c048a0",
+    "rows": 5454,
+    "first": 1772410500,
+    "last": 1774986900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-04-01_to_2026-04-30.parquet",
+    "md5": "0946610cdf23638341e32247d3becebb",
+    "rows": 4739,
+    "first": 1775002500,
+    "last": 1777578900
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-05-01_to_2026-05-31.parquet",
+    "md5": "778af9c181a9a60737ae4aef4d5f1415",
+    "rows": 4740,
+    "first": 1777853700,
+    "last": 1780084500
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-06-01_to_2026-06-30.parquet",
+    "md5": "7e758ac337cd6c6f205f91b5e096f72e",
+    "rows": 5214,
+    "first": 1780272900,
+    "last": 1782849300
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-07-01_to_2026-07-31.parquet",
+    "md5": "591cd03502149ed37fa168f28971c712",
+    "rows": 5451,
+    "first": 1782864900,
+    "last": 1785527700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-08-01_to_2026-08-31.parquet",
+    "md5": "d9b1b574bde3a3e46758bf26c269bc07",
+    "rows": 4977,
+    "first": 1785716100,
+    "last": 1788206100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-09-01_to_2026-09-30.parquet",
+    "md5": "e1bef44e66ec8fa6b66a63ab021a666e",
+    "rows": 5214,
+    "first": 1788221700,
+    "last": 1790798100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-10-01_to_2026-10-31.parquet",
+    "md5": "c913f003b5778c2e3e95cd77a8ffd799",
+    "rows": 5274,
+    "first": 1790813700,
+    "last": 1793393700
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-11-01_to_2026-11-30.parquet",
+    "md5": "4c998abf13fd6a905c455d9cb79f7a78",
+    "rows": 5069,
+    "first": 1793578500,
+    "last": 1796024100
+  },
+  {
+    "symbol": "GER40",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_DE30EUR_Germany-30/resolve/89a3abfb3dab2728564afd125e92f0440d52ed0c/5/OANDA_DE30EUR_Germany-30_5_2026-12-01_to_2026-12-31.parquet",
+    "md5": "896bf444c0ecb1b66c90108d32ca60ba",
+    "rows": 2241,
+    "first": 1796084100,
+    "last": 1797022500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-01-01_to_2023-01-31.parquet",
+    "md5": "37d756a00deb04cad884b41ce4134255",
+    "rows": 5779,
+    "first": 1672700400,
+    "last": 1675209300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-02-01_to_2023-02-28.parquet",
+    "md5": "d35e1a4a3c90609410abfbad090bd4d6",
+    "rows": 5491,
+    "first": 1675209600,
+    "last": 1677628500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-03-01_to_2023-03-31.parquet",
+    "md5": "900b94ba1000c56a5c7e3639868810a9",
+    "rows": 6336,
+    "first": 1677628800,
+    "last": 1680296100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-04-01_to_2023-04-30.parquet",
+    "md5": "0c096a685b847757bcc5d6d4dfa99ab4",
+    "rows": 5268,
+    "first": 1680472800,
+    "last": 1682898900
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-05-01_to_2023-05-31.parquet",
+    "md5": "a0e4814d60ce6e8f1cb0fca843942b81",
+    "rows": 6318,
+    "first": 1682899200,
+    "last": 1685577300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-06-01_to_2023-06-30.parquet",
+    "md5": "1ac91bb261fd314e864d77ecc01c704b",
+    "rows": 6018,
+    "first": 1685577600,
+    "last": 1688158500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-07-01_to_2023-07-31.parquet",
+    "md5": "24443d1b9f126d48cbbe24ebd434b01b",
+    "rows": 5790,
+    "first": 1688335200,
+    "last": 1690847700
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-08-01_to_2023-08-31.parquet",
+    "md5": "a76da26835853e3595139f5b3c98df32",
+    "rows": 6348,
+    "first": 1690848000,
+    "last": 1693526100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-09-01_to_2023-09-30.parquet",
+    "md5": "effacc076147f3707edc609a4ccb2741",
+    "rows": 5742,
+    "first": 1693526400,
+    "last": 1696020900
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-10-01_to_2023-10-31.parquet",
+    "md5": "569eba180c6926d5cd4a1235e608b789",
+    "rows": 6096,
+    "first": 1696197600,
+    "last": 1698796500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-11-01_to_2023-11-30.parquet",
+    "md5": "aa9f409d651a0a7e54eea1d7e1b38e9c",
+    "rows": 5990,
+    "first": 1698796800,
+    "last": 1701388500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2023-12-01_to_2023-12-31.parquet",
+    "md5": "dc2628b0550c0fe33a9ba7e103005e58",
+    "rows": 5508,
+    "first": 1701388800,
+    "last": 1703886900
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-01-01_to_2024-01-31.parquet",
+    "md5": "13bb547599a2cbe665c0232b8ac27eed",
+    "rows": 6054,
+    "first": 1704150000,
+    "last": 1706745300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-02-01_to_2024-02-29.parquet",
+    "md5": "6ad150f0d36616d5423dd1b302608783",
+    "rows": 5766,
+    "first": 1706745600,
+    "last": 1709250900
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-03-01_to_2024-03-31.parquet",
+    "md5": "5c305f32e4697d6ec8dcb3cb77ea0988",
+    "rows": 5532,
+    "first": 1709251200,
+    "last": 1711929300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-04-01_to_2024-04-30.parquet",
+    "md5": "62bf43d0cc7277447d844f3a6461add9",
+    "rows": 6072,
+    "first": 1711929600,
+    "last": 1714521300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-05-01_to_2024-05-31.parquet",
+    "md5": "de64d8ef5389d43d835310ac04776683",
+    "rows": 6294,
+    "first": 1714521600,
+    "last": 1717188900
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-06-01_to_2024-06-30.parquet",
+    "md5": "fd91887605a7597b25bc49ebc3b25976",
+    "rows": 5514,
+    "first": 1717365600,
+    "last": 1719791700
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-07-01_to_2024-07-31.parquet",
+    "md5": "728afed19d8a20d58d20d8fa2eff4e57",
+    "rows": 6318,
+    "first": 1719792000,
+    "last": 1722470100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-08-01_to_2024-08-31.parquet",
+    "md5": "9de02eee3566b0197da4f648e540da8b",
+    "rows": 6048,
+    "first": 1722470400,
+    "last": 1725051300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-09-01_to_2024-09-30.parquet",
+    "md5": "57265f2db2c1a8d8eccc457ced689d0d",
+    "rows": 5790,
+    "first": 1725228000,
+    "last": 1727740500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-10-01_to_2024-10-31.parquet",
+    "md5": "f27dad304b8e8fddf766cf23d55baecb",
+    "rows": 6348,
+    "first": 1727740800,
+    "last": 1730418900
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-11-01_to_2024-11-30.parquet",
+    "md5": "65f0346fa0e8c88046acd8c67b429432",
+    "rows": 5715,
+    "first": 1730419200,
+    "last": 1732909200
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2024-12-01_to_2024-12-31.parquet",
+    "md5": "5df8850d80226b62a93629ec12114b5d",
+    "rows": 5757,
+    "first": 1733094000,
+    "last": 1735682100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-01-01_to_2025-01-31.parquet",
+    "md5": "6c1acb3169d7b3b27322b20ed479b245",
+    "rows": 6042,
+    "first": 1735772400,
+    "last": 1738360500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-02-01_to_2025-02-28.parquet",
+    "md5": "bf2618438990e0ddb69e6483e18819b0",
+    "rows": 5490,
+    "first": 1738537200,
+    "last": 1740779700
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-03-01_to_2025-03-31.parquet",
+    "md5": "6670213e484844ab5962c69273039a28",
+    "rows": 5820,
+    "first": 1740956400,
+    "last": 1743465300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-04-01_to_2025-04-30.parquet",
+    "md5": "f8adb3d2af3364a2910e935ec26033e0",
+    "rows": 5795,
+    "first": 1743465600,
+    "last": 1746057300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-05-01_to_2025-05-31.parquet",
+    "md5": "2f7c03cc66d810387dabf154d9c86c0d",
+    "rows": 6018,
+    "first": 1746057600,
+    "last": 1748638500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-06-01_to_2025-06-30.parquet",
+    "md5": "852bad7622638973059e61570bc2dd09",
+    "rows": 5790,
+    "first": 1748815200,
+    "last": 1751327700
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-07-01_to_2025-07-31.parquet",
+    "md5": "5400a9d2b5cd28bfc749e30f966d0542",
+    "rows": 6300,
+    "first": 1751328000,
+    "last": 1754006100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-08-01_to_2025-08-31.parquet",
+    "md5": "5d05eae9d65838c01b6960492bcf546b",
+    "rows": 5796,
+    "first": 1754006400,
+    "last": 1756684500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-09-01_to_2025-09-30.parquet",
+    "md5": "c6b457049063e70defa326060df72659",
+    "rows": 6042,
+    "first": 1756684800,
+    "last": 1759276500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-10-01_to_2025-10-31.parquet",
+    "md5": "f7751db49c20567f6a71820f9bfeaf96",
+    "rows": 6323,
+    "first": 1759276800,
+    "last": 1761944100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-11-01_to_2025-11-30.parquet",
+    "md5": "d1dbb4b8ff53a6fa0e1a2523b563f9f6",
+    "rows": 5491,
+    "first": 1762124400,
+    "last": 1764546900
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2025-12-01_to_2025-12-31.parquet",
+    "md5": "875a1f26c2abcf28d5932f1a48d29155",
+    "rows": 6015,
+    "first": 1764547200,
+    "last": 1767218100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-01-01_to_2026-01-31.parquet",
+    "md5": "b23dab206ccfe28078bb8778e5fe8114",
+    "rows": 5766,
+    "first": 1767308400,
+    "last": 1769810100
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-02-01_to_2026-02-28.parquet",
+    "md5": "0715c93d6e1796680c72542e51eaeb24",
+    "rows": 5490,
+    "first": 1769986800,
+    "last": 1772229300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-03-01_to_2026-03-31.parquet",
+    "md5": "abceecc5e07296e54ae657abb6ec0c4a",
+    "rows": 6093,
+    "first": 1772406000,
+    "last": 1775001300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-04-01_to_2026-04-30.parquet",
+    "md5": "8e350fe925bbc45d27528bb8efdbccd5",
+    "rows": 5796,
+    "first": 1775001600,
+    "last": 1777593300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-05-01_to_2026-05-31.parquet",
+    "md5": "22db6f37ecfff3d5ad765851f09205ea",
+    "rows": 5766,
+    "first": 1777593600,
+    "last": 1780271700
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-06-01_to_2026-06-30.parquet",
+    "md5": "8c52f8af69fa974904a76076bd2e474b",
+    "rows": 6024,
+    "first": 1780272000,
+    "last": 1782863700
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-07-01_to_2026-07-31.parquet",
+    "md5": "fa77fb6d92d606870eff61a37cd3debb",
+    "rows": 6276,
+    "first": 1782864000,
+    "last": 1785531300
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-08-01_to_2026-08-31.parquet",
+    "md5": "f8ae09ae6b1b8b38cd9e7ddf86cf4c0b",
+    "rows": 5820,
+    "first": 1785708000,
+    "last": 1788220500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-09-01_to_2026-09-30.parquet",
+    "md5": "a99953fc663de17fb4ba9a11f2cc2ba4",
+    "rows": 6042,
+    "first": 1788220800,
+    "last": 1790812500
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-10-01_to_2026-10-31.parquet",
+    "md5": "e71154dfc5cd137c719a2f8954cd479b",
+    "rows": 6048,
+    "first": 1790812800,
+    "last": 1793393700
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-11-01_to_2026-11-30.parquet",
+    "md5": "2399285ed0f4d4a20ceb2235e9950804",
+    "rows": 5576,
+    "first": 1793574000,
+    "last": 1796026800
+  },
+  {
+    "symbol": "XAUUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/3b2c751e94a0bb45dd527554014d522bf3ebd7fd/5/OANDA_XAUUSD_Gold_5_2026-12-01_to_2026-12-31.parquet",
+    "md5": "c2011d7a71361e3e12e05646db4d5e82",
+    "rows": 2425,
+    "first": 1796083200,
+    "last": 1797012000
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-01-01_to_2023-01-31.parquet",
+    "md5": "a50c34e89165275af975804ec56bc082",
+    "rows": 6315,
+    "first": 1672614300,
+    "last": 1675209300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-02-01_to_2023-02-28.parquet",
+    "md5": "d6c5e4ebcb554331e9b02f164fc1e2fc",
+    "rows": 5760,
+    "first": 1675209600,
+    "last": 1677628500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-03-01_to_2023-03-31.parquet",
+    "md5": "2936087909b3d4c222c04d18fc0c34b9",
+    "rows": 6600,
+    "first": 1677628800,
+    "last": 1680296100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-04-01_to_2023-04-30.parquet",
+    "md5": "46e848fc07f77094121b5ea9e16d7c83",
+    "rows": 5794,
+    "first": 1680469200,
+    "last": 1682898900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-05-01_to_2023-05-31.parquet",
+    "md5": "9b6dd93becddc7499c8c47527a0e8723",
+    "rows": 6622,
+    "first": 1682899200,
+    "last": 1685577300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-06-01_to_2023-06-30.parquet",
+    "md5": "11bf489075f9834e79d3e7578b77ec10",
+    "rows": 6300,
+    "first": 1685577600,
+    "last": 1688158500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-07-01_to_2023-07-31.parquet",
+    "md5": "46758efb439b993c1cf3ab4db4730457",
+    "rows": 6082,
+    "first": 1688331600,
+    "last": 1690847700
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-08-01_to_2023-08-31.parquet",
+    "md5": "b300a49407345d5bb659c1f2ec9bd298",
+    "rows": 6622,
+    "first": 1690848000,
+    "last": 1693526100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-09-01_to_2023-09-30.parquet",
+    "md5": "39dcb46a9657cdb5caa4ff3099c1fe17",
+    "rows": 6011,
+    "first": 1693526400,
+    "last": 1696020900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-10-01_to_2023-10-31.parquet",
+    "md5": "524c43f9f5b1675632577e5135a68533",
+    "rows": 6371,
+    "first": 1696194000,
+    "last": 1698796500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-11-01_to_2023-11-30.parquet",
+    "md5": "da325ebeed23aca152be1b396d79a5cc",
+    "rows": 6324,
+    "first": 1698796800,
+    "last": 1701388500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2023-12-01_to_2023-12-31.parquet",
+    "md5": "0627fd9c1d9f6e5d41fb262ca7813b1d",
+    "rows": 5736,
+    "first": 1701388800,
+    "last": 1703886900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-01-01_to_2024-01-31.parquet",
+    "md5": "2e2a7e0cd8da5e8362e1de644e5950bf",
+    "rows": 6359,
+    "first": 1704146400,
+    "last": 1706745300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-02-01_to_2024-02-29.parquet",
+    "md5": "ed83912dcf1628a72a0625640a371ca2",
+    "rows": 6047,
+    "first": 1706745600,
+    "last": 1709250900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-03-01_to_2024-03-31.parquet",
+    "md5": "7cce1173a5fd14ee918b633df0ff4dab",
+    "rows": 6060,
+    "first": 1709251200,
+    "last": 1711929300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-04-01_to_2024-04-30.parquet",
+    "md5": "29c4e484a42b123ed4438ffbfa0c154e",
+    "rows": 6335,
+    "first": 1711929600,
+    "last": 1714521300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-05-01_to_2024-05-31.parquet",
+    "md5": "85f4f398d8ebdf6ff8756c395b219efd",
+    "rows": 6587,
+    "first": 1714521600,
+    "last": 1717188900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-06-01_to_2024-06-30.parquet",
+    "md5": "b9b01250b327756ffb0be2dd9daf5195",
+    "rows": 5794,
+    "first": 1717362000,
+    "last": 1719791700
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-07-01_to_2024-07-31.parquet",
+    "md5": "0ca77f3f1588fe2412dae0a4707a9353",
+    "rows": 6623,
+    "first": 1719792000,
+    "last": 1722470100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-08-01_to_2024-08-31.parquet",
+    "md5": "c923bc34116fc1f0bea2f321fedb5341",
+    "rows": 6299,
+    "first": 1722470400,
+    "last": 1725051300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-09-01_to_2024-09-30.parquet",
+    "md5": "0453543ea6a241bbfd328b0c4167883e",
+    "rows": 6084,
+    "first": 1725224400,
+    "last": 1727740500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-10-01_to_2024-10-31.parquet",
+    "md5": "c40cfeb3154968d3d674670744d23995",
+    "rows": 6623,
+    "first": 1727740800,
+    "last": 1730418900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-11-01_to_2024-11-30.parquet",
+    "md5": "9cccde89847f3f9f403e22e3e7ccd777",
+    "rows": 6011,
+    "first": 1730419200,
+    "last": 1732917300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2024-12-01_to_2024-12-31.parquet",
+    "md5": "e05a0feeaeab91fb989a966220df916f",
+    "rows": 6047,
+    "first": 1733090400,
+    "last": 1735682100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-01-01_to_2025-01-31.parquet",
+    "md5": "db94fd3935825b13645bdfc43b0679cb",
+    "rows": 6336,
+    "first": 1735768800,
+    "last": 1738360500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-02-01_to_2025-02-28.parquet",
+    "md5": "2e90f25626923f6d2bc76e58df5e0127",
+    "rows": 5759,
+    "first": 1738533600,
+    "last": 1740779700
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-03-01_to_2025-03-31.parquet",
+    "md5": "6e30974550b9d5b3bb96440cd6543baf",
+    "rows": 6084,
+    "first": 1740952800,
+    "last": 1743465300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-04-01_to_2025-04-30.parquet",
+    "md5": "b5b8dd4254d3dd1b92f412071c90f023",
+    "rows": 6334,
+    "first": 1743465600,
+    "last": 1746057300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-05-01_to_2025-05-31.parquet",
+    "md5": "ef0704c7ae69d66b00019e4ec1a755fd",
+    "rows": 6298,
+    "first": 1746057600,
+    "last": 1748638500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-06-01_to_2025-06-30.parquet",
+    "md5": "685fd7b668b16eb1c84f8529ad7c028f",
+    "rows": 6083,
+    "first": 1748811600,
+    "last": 1751327700
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-07-01_to_2025-07-31.parquet",
+    "md5": "178355fef7fb26591dadc8f485ded901",
+    "rows": 6624,
+    "first": 1751328000,
+    "last": 1754006100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-08-01_to_2025-08-31.parquet",
+    "md5": "01b749391cdacb0fbaf6bbe624406e37",
+    "rows": 6047,
+    "first": 1754006400,
+    "last": 1756684500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-09-01_to_2025-09-30.parquet",
+    "md5": "05dffd66014789a5c072e835446f68ac",
+    "rows": 6335,
+    "first": 1756684800,
+    "last": 1759276500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-10-01_to_2025-10-31.parquet",
+    "md5": "34cb197b713c7b513506939bb4a3455d",
+    "rows": 6588,
+    "first": 1759276800,
+    "last": 1761944100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-11-01_to_2025-11-30.parquet",
+    "md5": "b322bccc4e4a082841400ebcc449ab62",
+    "rows": 5784,
+    "first": 1762120800,
+    "last": 1764546900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2025-12-01_to_2025-12-31.parquet",
+    "md5": "0b6a61b96d3d89ecc66211be265cb5a1",
+    "rows": 6312,
+    "first": 1764547200,
+    "last": 1767218100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-01-01_to_2026-01-31.parquet",
+    "md5": "a912d22a3caca43fe9acdf734d196ed1",
+    "rows": 6048,
+    "first": 1767304800,
+    "last": 1769810100
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-02-01_to_2026-02-28.parquet",
+    "md5": "8975c4c313c936f7dc8ed5246f28afa5",
+    "rows": 5759,
+    "first": 1769983200,
+    "last": 1772229300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-03-01_to_2026-03-31.parquet",
+    "md5": "e93562eefb69c9c4a1600ad8b65dc4dd",
+    "rows": 6372,
+    "first": 1772402400,
+    "last": 1775001300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-04-01_to_2026-04-30.parquet",
+    "md5": "f5e48f7629b69caa48c6c83a3a85e6cd",
+    "rows": 6336,
+    "first": 1775001600,
+    "last": 1777593300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-05-01_to_2026-05-31.parquet",
+    "md5": "29c3161b93a257348911a622cbbf4fa0",
+    "rows": 6048,
+    "first": 1777593600,
+    "last": 1780271700
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-06-01_to_2026-06-30.parquet",
+    "md5": "6f339c9c8b217a85bb26a072a3dfbad4",
+    "rows": 6336,
+    "first": 1780272000,
+    "last": 1782863700
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-07-01_to_2026-07-31.parquet",
+    "md5": "4fa7a4bbbe0421d6e5ec9d862bfa5e4b",
+    "rows": 6587,
+    "first": 1782864000,
+    "last": 1785531300
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-08-01_to_2026-08-31.parquet",
+    "md5": "6b166c4ac3d98e5cbd7a92c83ae8eb5f",
+    "rows": 6084,
+    "first": 1785704400,
+    "last": 1788220500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-09-01_to_2026-09-30.parquet",
+    "md5": "156be7044db7150e8433d0175d98a18d",
+    "rows": 6336,
+    "first": 1788220800,
+    "last": 1790812500
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-10-01_to_2026-10-31.parquet",
+    "md5": "6eeb2b957a60e0929624d8b820062735",
+    "rows": 6299,
+    "first": 1790812800,
+    "last": 1793393700
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-11-01_to_2026-11-30.parquet",
+    "md5": "7cade30b541b2ad27f97398f09140eae",
+    "rows": 5882,
+    "first": 1793570400,
+    "last": 1796025900
+  },
+  {
+    "symbol": "EURUSD",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_EURUSD_EURUSD/resolve/dfe276cc646748bc959aea1eece17f5eaafc69dc/5/OANDA_EURUSD_EURUSD_5_2026-12-01_to_2026-12-31.parquet",
+    "md5": "2e51ee81dc5eb259d08bd4114c42fa34",
+    "rows": 2506,
+    "first": 1796083200,
+    "last": 1797007500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-01-01_to_2023-01-31.parquet",
+    "md5": "cc74aa0e0c957586718c60d2e41140bf",
+    "rows": 5777,
+    "first": 1672700400,
+    "last": 1675209300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-02-01_to_2023-02-28.parquet",
+    "md5": "e9a4b9e2186b7cb59f347db3b2979c96",
+    "rows": 5491,
+    "first": 1675209600,
+    "last": 1677628500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-03-01_to_2023-03-31.parquet",
+    "md5": "32b93f58748e9b7c22a46efe9bf3d754",
+    "rows": 6335,
+    "first": 1677628800,
+    "last": 1680296100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-04-01_to_2023-04-30.parquet",
+    "md5": "2b0c9404e425e3e6aeb65b065c9757b7",
+    "rows": 5267,
+    "first": 1680472800,
+    "last": 1682898900
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-05-01_to_2023-05-31.parquet",
+    "md5": "b70cb17c79197dfca5ef5af2d5a8e767",
+    "rows": 6309,
+    "first": 1682899200,
+    "last": 1685577300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-06-01_to_2023-06-30.parquet",
+    "md5": "2bcd39a4ba55096ec0d868d54ab679d7",
+    "rows": 6017,
+    "first": 1685577600,
+    "last": 1688158500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-07-01_to_2023-07-31.parquet",
+    "md5": "c394275c9b0793d6db55dc585d3a276e",
+    "rows": 5788,
+    "first": 1688335200,
+    "last": 1690847700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-08-01_to_2023-08-31.parquet",
+    "md5": "8f0a8eea7d6ff2a40742eef44012c848",
+    "rows": 6341,
+    "first": 1690848000,
+    "last": 1693526100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-09-01_to_2023-09-30.parquet",
+    "md5": "fdd7425c80a108957095a916f8416c70",
+    "rows": 5740,
+    "first": 1693526400,
+    "last": 1696020900
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-10-01_to_2023-10-31.parquet",
+    "md5": "a1b77e112ffc798dd90b3f5c64212b14",
+    "rows": 6096,
+    "first": 1696197600,
+    "last": 1698796500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-11-01_to_2023-11-30.parquet",
+    "md5": "106355a2c4b36c8bbeaab3bf35b5cb62",
+    "rows": 5991,
+    "first": 1698796800,
+    "last": 1701388500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2023-12-01_to_2023-12-31.parquet",
+    "md5": "de0825d373116954fff33690fe589532",
+    "rows": 5508,
+    "first": 1701388800,
+    "last": 1703886900
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-01-01_to_2024-01-31.parquet",
+    "md5": "4f1d2d6d8d9e51b34f17f31ebb30ca54",
+    "rows": 6052,
+    "first": 1704150000,
+    "last": 1706745300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-02-01_to_2024-02-29.parquet",
+    "md5": "2fa1821fc95195a79cea98903c4c811e",
+    "rows": 5759,
+    "first": 1706745600,
+    "last": 1709250900
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-03-01_to_2024-03-31.parquet",
+    "md5": "b575c7fdcd37fda961756d5080e493c0",
+    "rows": 5520,
+    "first": 1709251200,
+    "last": 1711929300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-04-01_to_2024-04-30.parquet",
+    "md5": "2109c3da8d18cae1337fb4d550d5140a",
+    "rows": 6070,
+    "first": 1711929600,
+    "last": 1714521300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-05-01_to_2024-05-31.parquet",
+    "md5": "cd15d24a4a85df2bb90ff7459ce68dc1",
+    "rows": 6277,
+    "first": 1714521600,
+    "last": 1717188900
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-06-01_to_2024-06-30.parquet",
+    "md5": "db4e61c49f5525e1053d6c3d09ee6aea",
+    "rows": 5502,
+    "first": 1717365600,
+    "last": 1719791700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-07-01_to_2024-07-31.parquet",
+    "md5": "c4509e0144537ad56874f46b631fcb59",
+    "rows": 6280,
+    "first": 1719792000,
+    "last": 1722470100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-08-01_to_2024-08-31.parquet",
+    "md5": "7462839131b5f6a44307dd63622da7c2",
+    "rows": 6044,
+    "first": 1722470400,
+    "last": 1725051300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-09-01_to_2024-09-30.parquet",
+    "md5": "2a9189d227e6ef6950a56839c00264fb",
+    "rows": 5780,
+    "first": 1725228000,
+    "last": 1727740500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-10-01_to_2024-10-31.parquet",
+    "md5": "a1f5d3504330bd5a8e33efadafe8e993",
+    "rows": 6345,
+    "first": 1727740800,
+    "last": 1730418900
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-11-01_to_2024-11-30.parquet",
+    "md5": "33f083d74b853d4865e2039800812ac8",
+    "rows": 5711,
+    "first": 1730419200,
+    "last": 1732909200
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2024-12-01_to_2024-12-31.parquet",
+    "md5": "c05d3b9a61bab324a5d346edd3f03723",
+    "rows": 5750,
+    "first": 1733094000,
+    "last": 1735682100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-01-01_to_2025-01-31.parquet",
+    "md5": "0b90c5b0158e699e7491b1d85c12db89",
+    "rows": 6009,
+    "first": 1735772400,
+    "last": 1738360500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-02-01_to_2025-02-28.parquet",
+    "md5": "64c5683964e00ea739cede19a7c68c0e",
+    "rows": 5489,
+    "first": 1738537200,
+    "last": 1740779700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-03-01_to_2025-03-31.parquet",
+    "md5": "f42e2fed6173b88aa28cb7810f7c8ec3",
+    "rows": 5816,
+    "first": 1740956400,
+    "last": 1743465300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-04-01_to_2025-04-30.parquet",
+    "md5": "ca314a6d30820e4b2d19a3f0c722f4b5",
+    "rows": 5792,
+    "first": 1743465600,
+    "last": 1746057300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-05-01_to_2025-05-31.parquet",
+    "md5": "8fa0f8e06f48756d2bf5289db7bf6dc9",
+    "rows": 6015,
+    "first": 1746057600,
+    "last": 1748638500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-06-01_to_2025-06-30.parquet",
+    "md5": "c59bbb3403994e04e532dbc8aa853a0b",
+    "rows": 5789,
+    "first": 1748815200,
+    "last": 1751327700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-07-01_to_2025-07-31.parquet",
+    "md5": "3a19ea7fefca3b42975270e35ddf6a74",
+    "rows": 6290,
+    "first": 1751328000,
+    "last": 1754006100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-08-01_to_2025-08-31.parquet",
+    "md5": "fd9a42f939504b8cdf105e0418b9efde",
+    "rows": 5786,
+    "first": 1754006400,
+    "last": 1756684500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-09-01_to_2025-09-30.parquet",
+    "md5": "9ba644d6b17286bec2a9ecbe7258c508",
+    "rows": 6013,
+    "first": 1756684800,
+    "last": 1759276500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-10-01_to_2025-10-31.parquet",
+    "md5": "d5e8bf402749de8db705b59bf8301f94",
+    "rows": 6316,
+    "first": 1759276800,
+    "last": 1761944100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-11-01_to_2025-11-30.parquet",
+    "md5": "0d7668e2afce5e267c7c4a230f3bd59c",
+    "rows": 5340,
+    "first": 1762124400,
+    "last": 1764546900
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2025-12-01_to_2025-12-31.parquet",
+    "md5": "8013e9b429935c22c08d789974c9c9ce",
+    "rows": 6010,
+    "first": 1764547200,
+    "last": 1767218100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-01-01_to_2026-01-31.parquet",
+    "md5": "5529a5dc9a1c6fb2ab8ab8f2f29adaae",
+    "rows": 5765,
+    "first": 1767308400,
+    "last": 1769810100
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-02-01_to_2026-02-28.parquet",
+    "md5": "d089907843f4c0b90e929a9fa080197a",
+    "rows": 5490,
+    "first": 1769986800,
+    "last": 1772229300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-03-01_to_2026-03-31.parquet",
+    "md5": "1fbb933bc8c914b44353f15b73fb6c8c",
+    "rows": 6096,
+    "first": 1772406000,
+    "last": 1775001300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-04-01_to_2026-04-30.parquet",
+    "md5": "d371e54949dab1c6ce1036c48c2d313b",
+    "rows": 5796,
+    "first": 1775001600,
+    "last": 1777593300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-05-01_to_2026-05-31.parquet",
+    "md5": "13caf50ae67c42e44b07ccaa2d078a74",
+    "rows": 5766,
+    "first": 1777593600,
+    "last": 1780271700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-06-01_to_2026-06-30.parquet",
+    "md5": "1c07781406e5cba7d6b730a45081bde7",
+    "rows": 6024,
+    "first": 1780272000,
+    "last": 1782863700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-07-01_to_2026-07-31.parquet",
+    "md5": "fea0e57b9c0d4c308116c2e2f6a60d48",
+    "rows": 6274,
+    "first": 1782864000,
+    "last": 1785531300
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-08-01_to_2026-08-31.parquet",
+    "md5": "148b477ef166d3ae493dca01ae79d2e6",
+    "rows": 5820,
+    "first": 1785708000,
+    "last": 1788220500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-09-01_to_2026-09-30.parquet",
+    "md5": "3eb68bc3eda369635f53bd8928bd40dc",
+    "rows": 6041,
+    "first": 1788220800,
+    "last": 1790812500
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-10-01_to_2026-10-31.parquet",
+    "md5": "52b1a422aea6a9b40a7fcb4455f374e5",
+    "rows": 6048,
+    "first": 1790812800,
+    "last": 1793393700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-11-01_to_2026-11-30.parquet",
+    "md5": "d5f31907888ac4ccdf900cd9ee87e751",
+    "rows": 5569,
+    "first": 1793574000,
+    "last": 1796024700
+  },
+  {
+    "symbol": "WTI",
+    "url": "https://huggingface.co/datasets/bunqi/OANDA_WTICOUSD_West-Texas-Oil/resolve/2886b53be4eae8a7b2b9b9c37bc142437e030bef/5/OANDA_WTICOUSD_West-Texas-Oil_5_2026-12-01_to_2026-12-31.parquet",
+    "md5": "eacf013bb56c395b2df6e5c3bde95f6f",
+    "rows": 2472,
+    "first": 1796083200,
+    "last": 1797026100
+  }
+]

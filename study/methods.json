@@ -1,0 +1,2162 @@
+[
+ {
+  "id": 1,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Sticky HDP-HMM (iHMM)",
+  "code": "F",
+  "url": "https://arxiv.org/abs/0905.2592",
+  "info": "Encourages regimes to persist while allowing new states to emerge."
+ },
+ {
+  "id": 2,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "BR-iHMM",
+  "code": "O",
+  "url": "https://proceedings.mlr.press/v306/yiu26a.html",
+  "info": "Reduces the influence of outliers on parameter estimates and the creation of new states."
+ },
+ {
+  "id": 3,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "DS-HDP-HMM",
+  "code": "F",
+  "url": "https://arxiv.org/abs/2004.03019",
+  "info": "Separates state-specific persistence from the distribution of transitions."
+ },
+ {
+  "id": 4,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "RS-HDP-HMM",
+  "code": "F",
+  "url": "https://arxiv.org/abs/2411.04278",
+  "info": "Allows recent observations to change regime persistence."
+ },
+ {
+  "id": 5,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "HDP-HSMM",
+  "code": "F",
+  "url": "https://jmlr.org/papers/v14/johnson13a.html",
+  "info": "Learns an episode duration distribution for each regime."
+ },
+ {
+  "id": 6,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "MS-AR, Hamilton",
+  "code": "F",
+  "url": "https://doi.org/10.2307/1912559",
+  "info": "Lets a hidden regime determine the autoregressive dynamics."
+ },
+ {
+  "id": 7,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "MS-GARCH",
+  "code": "F",
+  "url": "https://www.jstatsoft.org/article/view/v091i04",
+  "info": "Changes the conditional variance equation from one regime to another."
+ },
+ {
+  "id": 8,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "MS-SV",
+  "code": "O",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2452306218300352",
+  "info": "Separates latent stochastic volatility from the discrete market regime."
+ },
+ {
+  "id": 9,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Binomial Markov-Switching Multifractal",
+  "code": "F",
+  "url": "https://doi.org/10.1093/jjfinec/nbh003",
+  "info": "Combines volatility factors with different degrees of persistence."
+ },
+ {
+  "id": 10,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Financial HHMM",
+  "code": "F",
+  "url": "https://arxiv.org/abs/2007.14874",
+  "info": "Distinguishes broad trends from short-term fluctuations."
+ },
+ {
+  "id": 11,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Factorial HMM",
+  "code": "F",
+  "url": "https://doi.org/10.1023/A:1007425814087",
+  "info": "Builds a joint state from several hidden chains."
+ },
+ {
+  "id": 12,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "HDP-HMM-LT",
+  "code": "F",
+  "url": "https://proceedings.mlr.press/v70/dawson17a.html",
+  "info": "Favors transitions between nearby states in a latent space."
+ },
+ {
+  "id": 13,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "BP-AR-HMM",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/1308.4747",
+  "info": "Selectively shares autoregressive regimes across multiple series."
+ },
+ {
+  "id": 14,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "HDP-SLDS",
+  "code": "F",
+  "url": "https://arxiv.org/abs/1003.3829",
+  "info": "Learns linear modes with continuous latent variables."
+ },
+ {
+  "id": 15,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "FlowHMM",
+  "code": "F",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/39c5871aa13be86ab978cba7069cbcec-Abstract.html",
+  "info": "Models observation distributions through invertible neural transformations."
+ },
+ {
+  "id": 16,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "HDP-Flow",
+  "code": "F+",
+  "url": "https://proceedings.mlr.press/v286/tonekaboni25a.html",
+  "info": "Learns states that can transfer across groups of time series."
+ },
+ {
+  "id": 17,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Nonhomogeneous MS-GAMLSS",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2601.03760",
+  "info": "Allows past covariates to affect both observation distributions and transition probabilities."
+ },
+ {
+  "id": 18,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "rSLDS",
+  "code": "F",
+  "url": "https://proceedings.mlr.press/v54/linderman17a.html",
+  "info": "Lets the continuous state influence the next dynamic mode."
+ },
+ {
+  "id": 19,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "SNLDS",
+  "code": "F",
+  "url": "https://proceedings.mlr.press/v119/dong20e.html",
+  "info": "Switches between nonlinear dynamics using continuous and discrete latent variables."
+ },
+ {
+  "id": 20,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "RED-SDS",
+  "code": "F",
+  "url": "https://arxiv.org/abs/2110.13878",
+  "info": "Learns regime durations together with state-dependent transitions."
+ },
+ {
+  "id": 21,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "DS³M",
+  "code": "F",
+  "url": "https://arxiv.org/abs/2106.02329",
+  "info": "Combines neural recurrence with stochastic factors and discrete states."
+ },
+ {
+  "id": 22,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "GRASS",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2306.00370",
+  "info": "Models interactions between entities through dynamic graphs."
+ },
+ {
+  "id": 23,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "HSRDM",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2401.14973",
+  "info": "Models collective and individual regimes in a hierarchy."
+ },
+ {
+  "id": 24,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Switching Diffusion",
+  "code": "F",
+  "url": "https://arxiv.org/abs/2109.14492",
+  "info": "Associates continuous-time diffusion dynamics with discrete regimes."
+ },
+ {
+  "id": 25,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Markovian RNN",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2006.10119",
+  "info": "Updates regime weights from successive prediction errors."
+ },
+ {
+  "id": 26,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "RHINE",
+  "code": "F+",
+  "url": "https://epubs.siam.org/doi/10.1137/1.9781611978032.61",
+  "info": "Learns nonlinear representations specific to financial regimes."
+ },
+ {
+  "id": 27,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "GRSTU",
+  "code": "F",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4810879",
+  "info": "Extracts discrete switches through gated recurrent units."
+ },
+ {
+  "id": 28,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Markov-Modulated Hawkes Process",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2502.04027",
+  "info": "Distinguishes regimes by how frequently market events occur and how strongly they trigger further events."
+ },
+ {
+  "id": 29,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "FlowMSM",
+  "code": "F+",
+  "url": "https://proceedings.mlr.press/v306/hulsman26a.html",
+  "info": "Separates multivariate regimes from contemporaneous relationships between variables."
+ },
+ {
+  "id": 30,
+  "group": "Markov models and latent dynamics",
+  "task": "state",
+  "name": "Time-Adaptive Gaussian Model",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2102.01238",
+  "info": "Combines hidden chains with Gaussian graphs that describe dependencies between variables."
+ },
+ {
+  "id": 31,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "SETAR",
+  "code": "F",
+  "url": "https://doi.org/10.1111/j.2517-6161.1980.tb01126.x",
+  "info": "Selects an autoregressive regime by applying thresholds to past observations."
+ },
+ {
+  "id": 32,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Hysteretic AR",
+  "code": "F",
+  "url": "https://doi.org/10.1093/biomet/asv017",
+  "info": "Retains the previous regime between two distinct thresholds."
+ },
+ {
+  "id": 33,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "GMAR",
+  "code": "F",
+  "url": "https://doi.org/10.1111/jtsa.12108",
+  "info": "Derives autoregressive mixture probabilities from lagged values."
+ },
+ {
+  "id": 34,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "MS with Score-Driven Transitions",
+  "code": "F",
+  "url": "https://doi.org/10.1111/jtsa.12211",
+  "info": "Adjusts transitions using the predictive likelihood score."
+ },
+ {
+  "id": 35,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "MS with Endogenous Switching",
+  "code": "F",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0304407607002126",
+  "info": "Links observed shocks to the mechanism behind regime changes."
+ },
+ {
+  "id": 36,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "NHHM with External Predictors",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2011.03741",
+  "info": "Uses external economic variables to alter transitions and conditional returns."
+ },
+ {
+  "id": 37,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Regime-Switching Dynamic Correlation",
+  "code": "F+",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0304407605000187",
+  "info": "Separates changes in individual volatility from shifts in correlation."
+ },
+ {
+  "id": 38,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "MS R-Vine",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/1604.05598",
+  "info": "Switches between dependence structures built from pairwise copulas."
+ },
+ {
+  "id": 39,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Markov-Switching Factor Model",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2210.09828",
+  "info": "Lets the regime change each series’ exposure to common factors."
+ },
+ {
+  "id": 40,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Coupled HMM",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2004.14700",
+  "info": "Allows hidden chains to interact and switch at different times."
+ },
+ {
+  "id": 41,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Hidden Markov Nonlinear ICA",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2006.12107",
+  "info": "Identifies independent sources and their hidden regimes jointly."
+ },
+ {
+  "id": 42,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Bayesian Higher-Order HMM",
+  "code": "F",
+  "url": "https://arxiv.org/abs/1805.12201",
+  "info": "Uses tensor factorization to select relevant lags and interactions between states."
+ },
+ {
+  "id": 43,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Variable-Length HMM",
+  "code": "F",
+  "url": "https://arxiv.org/abs/1109.0392",
+  "info": "Uses a context tree to determine how much history transitions require."
+ },
+ {
+  "id": 44,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Block-Diagonal iHMM",
+  "code": "F",
+  "url": "https://proceedings.mlr.press/v5/stepleton09a.html",
+  "info": "Favors transitions within blocks of related states."
+ },
+ {
+  "id": 45,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Reversible iHMM",
+  "code": "F",
+  "url": "https://konstantinapalla.netlify.app/resources/SHGP/ghmm.pdf",
+  "info": "Enforces reversible transitions through symmetric gamma processes."
+ },
+ {
+  "id": 46,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Harmonic HMM",
+  "code": "F",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611772/",
+  "info": "Distinguishes regimes by the frequencies and amplitudes of oscillations."
+ },
+ {
+  "id": 47,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "GP-HSMM",
+  "code": "F",
+  "url": "https://doi.org/10.3389/fnbot.2017.00067",
+  "info": "Models each segment’s trajectory with a Gaussian process."
+ },
+ {
+  "id": 48,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Functional HSMM",
+  "code": "V",
+  "url": "https://arxiv.org/abs/2611.26838",
+  "info": "Identifies states of varying duration from consecutive completed curves."
+ },
+ {
+  "id": 49,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Bayesian Nonparametric Dynamical Clustering",
+  "code": "V",
+  "url": "https://arxiv.org/abs/2510.06919",
+  "info": "Separates differences in dynamics from changes in amplitude and timing."
+ },
+ {
+  "id": 50,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Cloned HMM",
+  "code": "F",
+  "url": "https://arxiv.org/abs/1905.00507",
+  "info": "Allows the same symbol to arise from distinct hidden states."
+ },
+ {
+  "id": 51,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "CSSR",
+  "code": "P",
+  "url": "https://mlanthology.org/uai/2004/shalizi2004uai-blind/",
+  "info": "Groups symbolic histories with equivalent predictive distributions."
+ },
+ {
+  "id": 52,
+  "group": "Thresholds, memory and transitions",
+  "task": "state",
+  "name": "Bayesian Structural Inference",
+  "code": "F",
+  "url": "https://arxiv.org/abs/1309.1392",
+  "info": "Selects a hidden topology from candidate unifilar automata."
+ },
+ {
+  "id": 53,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Greedy Online Classification, Nystrup et al.",
+  "code": "O",
+  "url": "https://doi.org/10.3905/jfds.2020.2.3.025",
+  "info": "Classifies each new observation with an immediate penalty for switching states."
+ },
+ {
+  "id": 54,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Discrete Jump Model",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2402.05272",
+  "info": "Reoptimizes the state path through the present and reports its final state."
+ },
+ {
+  "id": 55,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Sparse Jump Model",
+  "code": "P",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0957417421009647",
+  "info": "Selects relevant features and the sequence of regimes jointly."
+ },
+ {
+  "id": 56,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Continuous Jump Model",
+  "code": "P",
+  "url": "https://collaborate.princeton.edu/en/publications/identifying-patterns-in-financial-markets-extending-the-statistic/",
+  "info": "Represents regime membership with probability vectors."
+ },
+ {
+  "id": 57,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Fuzzy Jump Model",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2509.26029",
+  "info": "Estimates gradual memberships through fuzzy clustering with a jump penalty."
+ },
+ {
+  "id": 58,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Structural Volatility Regimes, Prakash et al.",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2004.09963",
+  "info": "Matches the current distribution to historical volatility clusters."
+ },
+ {
+  "id": 59,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Intraday Signatures, Hendricks et al.",
+  "code": "O+",
+  "url": "https://doi.org/10.1080/14697688.2016.1171378",
+  "info": "Compares intraday activity with signatures of historical market states."
+ },
+ {
+  "id": 60,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Asynchronous Market Configurations, Hendricks et al.",
+  "code": "O+",
+  "url": "https://arxiv.org/abs/1603.06805",
+  "info": "Clusters asynchronous features in real time using Fourier correlations."
+ },
+ {
+  "id": 61,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Wasserstein k-Means",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2110.11848",
+  "info": "Clusters one-dimensional empirical distributions by Wasserstein distance."
+ },
+ {
+  "id": 62,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Sliced Wasserstein k-Means",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2310.01285",
+  "info": "Compares multidimensional distributions through projections in several directions."
+ },
+ {
+  "id": 63,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Path Signatures, Bilokon et al.",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2107.00066",
+  "info": "Clusters path signatures that preserve information about the order of moves."
+ },
+ {
+  "id": 64,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "VLSTAR for Realized Covariances",
+  "code": "F+",
+  "url": "https://arxiv.org/abs/2104.03667",
+  "info": "Describes smooth logistic transitions between covariance regimes."
+ },
+ {
+  "id": 65,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Hierarchical Clustering of Realized Covariances",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2104.03667",
+  "info": "Builds a hierarchy of states by merging similar windows."
+ },
+ {
+  "id": 66,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Correlation States, Münnix et al.",
+  "code": "P+",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437514/",
+  "info": "Groups intervals with similar correlation matrices across instruments."
+ },
+ {
+  "id": 67,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Residual Correlations, Heckens et al.",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2004.12336",
+  "info": "Removes the common component before comparing correlation structures."
+ },
+ {
+  "id": 68,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "ICC, Procacci and Aste",
+  "code": "P+",
+  "url": "https://www.tandfonline.com/doi/full/10.1080/14697688.2019.1622313",
+  "info": "Associates regimes with distinct means and sparse precision matrices."
+ },
+ {
+  "id": 69,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Probabilistic Classification of Periods in Large Panels",
+  "code": "P+",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/sam.70084",
+  "info": "Identifies recurring periods from the joint behavior of a broad set of instruments."
+ },
+ {
+  "id": 70,
+  "group": "Market regimes and jump models",
+  "task": "state",
+  "name": "Efficient Frontier Coefficient States",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2604.03946",
+  "info": "Groups parameters estimated from relationships between asset returns."
+ },
+ {
+  "id": 71,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "StreamScope",
+  "code": "O",
+  "url": "https://www.dm.sanken.osaka-u.ac.jp/~yasushi/publications/streamscope.pdf",
+  "info": "Compares the cost of describing a window with a familiar regime or a new one."
+ },
+ {
+  "id": 72,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "OrbitMap",
+  "code": "O",
+  "url": "https://www.dm.sanken.osaka-u.ac.jp/~yasuko/PUBLICATIONS/kdd19-orbitmap.pdf",
+  "info": "Reuses nonlinear models and estimates transitions between them."
+ },
+ {
+  "id": 73,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "RegimeCast",
+  "code": "O",
+  "url": "https://www.dm.sanken.osaka-u.ac.jp/~yasushi/publications/regimecast.pdf",
+  "info": "Builds and expands a library of models for forecasting."
+ },
+ {
+  "id": 74,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "Memory for Recurring Clusters, Namitha et al.",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1186/s40537-020-00354-1",
+  "info": "Recalls stored clusters when a familiar distribution returns."
+ },
+ {
+  "id": 75,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "TICC",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1706.03161",
+  "info": "Identifies temporal structure through block Toeplitz precision matrices."
+ },
+ {
+  "id": 76,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "MASA",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1809.01819",
+  "info": "Uses recurring sequences of states in a particular order."
+ },
+ {
+  "id": 77,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "AutoPlait",
+  "code": "P",
+  "url": "https://www.dm.sanken.osaka-u.ac.jp/~yasuko/PUBLICATIONS/sigmod14-autoplait.pdf",
+  "info": "Divides a series into segments described by reusable models."
+ },
+ {
+  "id": 78,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "CLaP",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2504.01783",
+  "info": "Merges segments that a classifier struggles to distinguish."
+ },
+ {
+  "id": 79,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "Hidalgo",
+  "code": "V",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7536196/",
+  "info": "Separates observations by the intrinsic dimension of their neighborhoods."
+ },
+ {
+  "id": 80,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "Time2State",
+  "code": "P+",
+  "url": "https://github.com/Lab-ANT/Time2State",
+  "info": "Learns how adjacent time windows resemble or differ from one another."
+ },
+ {
+  "id": 81,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "E2USD",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2402.14041",
+  "info": "Compresses frequency information before learning contrasting states."
+ },
+ {
+  "id": 82,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "StreamStory",
+  "code": "P+",
+  "url": "https://ieeexplore.ieee.org/document/8340877",
+  "info": "Builds a hierarchy by merging states of a Markov chain."
+ },
+ {
+  "id": 83,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "Sequential Subspace Clustering",
+  "code": "P",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29757734/",
+  "info": "Uses continuity over time to distinguish successive subspaces."
+ },
+ {
+  "id": 84,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "Deep Temporal Clustering",
+  "code": "V",
+  "url": "https://arxiv.org/abs/1802.01059",
+  "info": "Learns a compact representation and clusters sequences at the same time."
+ },
+ {
+  "id": 85,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "SOM-VAE",
+  "code": "V",
+  "url": "https://arxiv.org/abs/1806.02199",
+  "info": "Assigns sequences to discrete states on a map of related patterns."
+ },
+ {
+  "id": 86,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "T-DPSOM",
+  "code": "V",
+  "url": "https://arxiv.org/abs/1910.01590",
+  "info": "Learns probabilities of state membership that depend on the sequence over time."
+ },
+ {
+  "id": 87,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "iERAL",
+  "code": "V",
+  "url": "https://link.springer.com/article/10.1007/s12530-025-09713-w",
+  "info": "Aligns windows with prototypes that allow a range of variation."
+ },
+ {
+  "id": 88,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "k-Shape",
+  "code": "V",
+  "url": "https://www.paparrizos.org/papers/PaparrizosSIGMOD15.pdf",
+  "info": "Compares shapes at different time offsets using normalized correlation."
+ },
+ {
+  "id": 89,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "K-Spectral Centroid",
+  "code": "V",
+  "url": "https://snap.stanford.edu/data/ksc.html",
+  "info": "Learns a representative shape that allows changes in scale and timing."
+ },
+ {
+  "id": 90,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "Unsupervised Shapelets",
+  "code": "V",
+  "url": "https://ieeexplore.ieee.org/abstract/document/6413851/",
+  "info": "Separates periods by their distance from distinctive subsequences."
+ },
+ {
+  "id": 91,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "DTW Barycenter Clustering",
+  "code": "V",
+  "url": "https://tslearn.readthedocs.io/en/stable/user_guide/clustering.html",
+  "info": "Builds representative curves after nonlinear time alignment."
+ },
+ {
+  "id": 92,
+  "group": "Temporal segmentation and sequence patterns",
+  "task": "state",
+  "name": "Global Alignment Kernel Clustering",
+  "code": "V",
+  "url": "https://tslearn.readthedocs.io/en/stable/user_guide/clustering.html",
+  "info": "Combines multiple possible time alignments into a single similarity score."
+ },
+ {
+  "id": 93,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Recurrence Grammar",
+  "code": "P",
+  "url": "https://doi.org/10.1103/PhysRevLett.110.154101",
+  "info": "Identifies recurring regions by replacing time indices with shared symbols."
+ },
+ {
+  "id": 94,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Recurrence Networks, Vega et al.",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1404.7807",
+  "info": "Finds relatively persistent communities in a network calibrated from repeated patterns."
+ },
+ {
+  "id": 95,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Wasserstein Segmentation, Gentile et al.",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2603.01989",
+  "info": "Uses changes in Wasserstein distance to detect transitions and then groups the resulting episodes."
+ },
+ {
+  "id": 96,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Multidimensional HFS",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2103.04615",
+  "info": "Groups periods by the time between extreme events."
+ },
+ {
+  "id": 97,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Topological K-Means for Heavy-Tailed Returns",
+  "code": "P",
+  "url": "https://www.mdpi.com/2227-7390/14/7/1098",
+  "info": "Applies persistent homology to returns with heavy tails."
+ },
+ {
+  "id": 98,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Momentum and Risk States, Oliva and Tinjala",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2510.00953",
+  "info": "Distinguishes market conditions using momentum and risk over several horizons."
+ },
+ {
+  "id": 99,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "FEM-BV-VAR",
+  "code": "P+",
+  "url": "https://journals.ametsoc.org/view/journals/atsc/78/5/JAS-D-20-0282.1.xml",
+  "info": "Limits how quickly membership changes across local autoregressive regimes."
+ },
+ {
+  "id": 100,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "G-PCCA",
+  "code": "P+",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31067901/",
+  "info": "Uses Schur vectors to group microstates in systems whose dynamics can differ forward and backward in time."
+ },
+ {
+  "id": 101,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "BACE",
+  "code": "P+",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3477182/",
+  "info": "Merges microstates using Bayesian uncertainty about their transitions."
+ },
+ {
+  "id": 102,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "VAMPnets",
+  "code": "P+",
+  "url": "https://www.nature.com/articles/s41467-017-02388-1",
+  "info": "Learns state membership from pairs of observations separated in time."
+ },
+ {
+  "id": 103,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Temporal Graphs, Masuda and Holme",
+  "code": "P+",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6349888/",
+  "info": "Groups successive graphs by structural distance in a hierarchy."
+ },
+ {
+  "id": 104,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Graphs and Random Walks, Blašković et al.",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2412.12187",
+  "info": "Uses random walks to compare communities in networks over time."
+ },
+ {
+  "id": 105,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Modal Networks, Kirkley et al.",
+  "code": "P+",
+  "url": "https://www.nature.com/articles/s42005-023-01270-5",
+  "info": "Compresses a history of graphs into a set of representative networks."
+ },
+ {
+  "id": 106,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Attributed Graphs, Zhao and Yu",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/1301.6780",
+  "info": "Adapts the distance between graphs using their links and attributes."
+ },
+ {
+  "id": 107,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "LEiDA",
+  "code": "P+",
+  "url": "https://www.nature.com/articles/s41598-017-05425-7",
+  "info": "Groups the leading eigenvectors of phase synchrony matrices."
+ },
+ {
+  "id": 108,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Dynamic Connectivity, Allen et al.",
+  "code": "P+",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3920766/",
+  "info": "Clusters correlations measured between independent components over successive windows."
+ },
+ {
+  "id": 109,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "Microstates, Pascual-Marqui et al.",
+  "code": "P+",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7622149/",
+  "info": "Identifies recurring configurations regardless of the sign of the signal."
+ },
+ {
+  "id": 110,
+  "group": "Recurrence and dynamic networks",
+  "task": "state",
+  "name": "AAHC",
+  "code": "P+",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6119811/",
+  "info": "Gradually dissolves weak groups and redistributes their observations."
+ },
+ {
+  "id": 111,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "BIRCH",
+  "code": "V",
+  "url": "https://book.moa.cms.waikato.ac.nz/chapter_9.html/",
+  "info": "Compresses observations into a tree of local statistics."
+ },
+ {
+  "id": 112,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "BICO",
+  "code": "V",
+  "url": "https://book.moa.cms.waikato.ac.nz/chapter_9.html/",
+  "info": "Builds a weighted summary while controlling the cost of clustering."
+ },
+ {
+  "id": 113,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "CluStream",
+  "code": "V",
+  "url": "https://book.moa.cms.waikato.ac.nz/chapter_9.html/",
+  "info": "Records small clusters at several time scales."
+ },
+ {
+  "id": 114,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "ClusTree",
+  "code": "V",
+  "url": "https://moa.cms.waikato.ac.nz/details/stream-clustering/",
+  "info": "Adapts tree updates to the pace of incoming observations."
+ },
+ {
+  "id": 115,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "StreamKM++",
+  "code": "V",
+  "url": "https://book.moa.cms.waikato.ac.nz/chapter_9.html/",
+  "info": "Uses weighted sampling and hierarchical summaries to estimate cluster centers."
+ },
+ {
+  "id": 116,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "DenStream",
+  "code": "V",
+  "url": "https://moa.cms.waikato.ac.nz/details/stream-clustering/",
+  "info": "Distinguishes emerging dense groups from isolated points."
+ },
+ {
+  "id": 117,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "DBSTREAM",
+  "code": "V",
+  "url": "https://cran.r-project.org/web/packages/stream/vignettes/DBSTREAM.html",
+  "info": "Links small clusters by the density of observations they share."
+ },
+ {
+  "id": 118,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "D-Stream",
+  "code": "V",
+  "url": "https://www.cse.wustl.edu/~yixin.chen/public/sigproc-sp.pdf",
+  "info": "Accumulates density on a grid while giving recent observations more weight."
+ },
+ {
+  "id": 119,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "CEDAS",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0020025516319247",
+  "info": "Tracks clusters of irregular shape and the links between them."
+ },
+ {
+  "id": 120,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "MuDi-Stream",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1084804514002665",
+  "info": "Combines small clusters and grid cells to handle regions of different densities."
+ },
+ {
+  "id": 121,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "EDMStream",
+  "code": "V",
+  "url": "https://arxiv.org/abs/1710.00867",
+  "info": "Tracks peaks in density and the neighborhoods around them."
+ },
+ {
+  "id": 122,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "E-Stream",
+  "code": "V",
+  "url": "https://link.springer.com/article/10.1186/s41044-016-0011-3",
+  "info": "Handles the appearance, disappearance, merger and division of groups."
+ },
+ {
+  "id": 123,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "SOStream",
+  "code": "V",
+  "url": "https://michael.hahsler.net/research/paper/SOStream_2012.pdf",
+  "info": "Adapts neighborhoods through self-organization and local density."
+ },
+ {
+  "id": 124,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "FlockStream",
+  "code": "V",
+  "url": "https://staff.icar.cnr.it/pizzuti/pubblicazioni/ictai09.pdf",
+  "info": "Models interactions using rules of collective motion."
+ },
+ {
+  "id": 125,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "MCMSTStream",
+  "code": "V",
+  "url": "https://link.springer.com/article/10.1007/s00521-024-09443-1",
+  "info": "Connects microclusters through a minimum spanning tree."
+ },
+ {
+  "id": 126,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "SWClustering",
+  "code": "V",
+  "url": "https://research.ibm.com/publications/tracking-clusters-in-evolving-data-streams-over-sliding-windows",
+  "info": "Tracks how groups evolve across rolling windows."
+ },
+ {
+  "id": 127,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "VDStream",
+  "code": "V",
+  "url": "https://journals.sagepub.com/doi/10.1177/1748301816670163",
+  "info": "Adjusts density thresholds as the distribution changes."
+ },
+ {
+  "id": 128,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "AutoCloud",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0020025519311363",
+  "info": "Forms groups according to how typical or unusual observations are."
+ },
+ {
+  "id": 129,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "BOCEDS",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0020025519302191",
+  "info": "Retains inactive groups that may become relevant again."
+ },
+ {
+  "id": 130,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "FEAC-Stream",
+  "code": "V",
+  "url": "https://repositorio.inesctec.pt/items/a0d5c287-1c24-4ce2-91a4-3d1621ae6207",
+  "info": "Reassesses the number of groups as the distribution changes."
+ },
+ {
+  "id": 131,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "CFCP",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0020025522011069",
+  "info": "Aims to control the probability of assigning an observation to the wrong cluster."
+ },
+ {
+  "id": 132,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "TNStream",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0957417426007530",
+  "info": "Uses close neighborhoods to connect groups of different densities."
+ },
+ {
+  "id": 133,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "evoStream",
+  "code": "V",
+  "url": "https://michael.hahsler.net/stream/reference/DSC_evoStream.html",
+  "info": "Refines larger clusters as observations arrive."
+ },
+ {
+  "id": 134,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "HASTREAM",
+  "code": "V",
+  "url": "https://publications.rwth-aachen.de/record/478963/files/478963.pdf",
+  "info": "Selects stable groups from a hierarchy of densities."
+ },
+ {
+  "id": 135,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "HDDStream",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/org/science/article/pii/S1546221823003363",
+  "info": "Identifies the features that best characterize each microcluster."
+ },
+ {
+  "id": 136,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "Online Frame-Based Clustering",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0031320316001059",
+  "info": "Filters outliers and forms groups from successive batches."
+ },
+ {
+  "id": 137,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "ECM",
+  "code": "V",
+  "url": "https://kedri.aut.ac.nz/__data/assets/pdf_file/0018/23256/qs2001_36.pdf",
+  "info": "Adjusts the position and radius of evolving groups together."
+ },
+ {
+  "id": 138,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "Dynamical CRP",
+  "code": "V",
+  "url": "https://proceedings.mlr.press/v199/schaeffer22a.html",
+  "info": "Allows existing cluster weights to evolve between observations."
+ },
+ {
+  "id": 139,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "Dynamic Means",
+  "code": "V",
+  "url": "https://people.bu.edu/bkulis/pubs/nips_dynmeans.pdf",
+  "info": "Assigns different costs to reviving old groups and forming new ones."
+ },
+ {
+  "id": 140,
+  "group": "Incremental clustering",
+  "task": "state",
+  "name": "Recursive Bayesian Clustering, Schaeffer et al.",
+  "code": "V",
+  "url": "https://proceedings.mlr.press/v161/schaeffer21a.html",
+  "info": "Recursively approximates assignment probabilities in a nonparametric mixture."
+ },
+ {
+  "id": 141,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "Growing Neural Gas",
+  "code": "V",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/d56b9fc4b0f1be8871f5e1c40c0067e7-Paper.pdf",
+  "info": "Adds nodes where representation errors remain high."
+ },
+ {
+  "id": 142,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "Grow When Required",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0893608002000783",
+  "info": "Expands the network according to activation and familiarity with earlier observations."
+ },
+ {
+  "id": 143,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "Fuzzy ART",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/089360809190056B",
+  "info": "Creates categories when similarity falls below the vigilance threshold."
+ },
+ {
+  "id": 144,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "TopoART",
+  "code": "V",
+  "url": "https://pub.uni-bielefeld.de/download/1925596/2499061/tscherepanow.marko2010TopoART-ICANN.pdf",
+  "info": "Learns how categories connect across a hierarchy of levels."
+ },
+ {
+  "id": 145,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "SOMTimeS",
+  "code": "V",
+  "url": "https://link.springer.com/article/10.1007/s10618-023-00979-9",
+  "info": "Adapts a self-organizing map to distances between sequences."
+ },
+ {
+  "id": 146,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "GHSORM",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0020025523007065",
+  "info": "Combines a denoising autoencoder with hierarchical maps."
+ },
+ {
+  "id": 147,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "Neural Gas",
+  "code": "V",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18267757/",
+  "info": "Updates prototypes according to their distance rank."
+ },
+ {
+  "id": 148,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "Gaussian ART",
+  "code": "V",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18244462/",
+  "info": "Learns Gaussian descriptions of categories as observations arrive."
+ },
+ {
+  "id": 149,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "SOINN",
+  "code": "V",
+  "url": "https://haselab.info/soinn-e/",
+  "info": "Learns local neighborhoods incrementally and removes isolated nodes."
+ },
+ {
+  "id": 150,
+  "group": "Self-organization and prototypes",
+  "task": "state",
+  "name": "SECLEDS",
+  "code": "V",
+  "url": "https://arxiv.org/abs/2206.12190",
+  "info": "Represents each group with several medoids whose votes change over time."
+ },
+ {
+  "id": 151,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "R-Clustering",
+  "code": "V",
+  "url": "https://link.springer.com/article/10.1007/s10618-024-01018-x",
+  "info": "Represents sequences through their responses to random convolutional filters."
+ },
+ {
+  "id": 152,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "DTCR",
+  "code": "V",
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/1359aa933b48b754a2f54adb688bfa77-Abstract.html",
+  "info": "Learns to reconstruct and cluster sequences in the same model."
+ },
+ {
+  "id": 153,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "DTCC",
+  "code": "V",
+  "url": "https://arxiv.org/abs/2212.14366",
+  "info": "Combines temporal reconstruction with contrastive learning for clustering."
+ },
+ {
+  "id": 154,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "CRLI",
+  "code": "V+",
+  "url": "https://cdn.aaai.org/ojs/17070/17070-13-20564-1-2-20210518.pdf",
+  "info": "Learns to fill missing observations and distinguish groups of series together."
+ },
+ {
+  "id": 155,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "RDDC",
+  "code": "V",
+  "url": "https://arxiv.org/abs/1811.12050",
+  "info": "Separates cluster distributions using a recurrent neural representation."
+ },
+ {
+  "id": 156,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "VaDE",
+  "code": "V",
+  "url": "https://arxiv.org/abs/1611.05148",
+  "info": "Learns a latent representation through a Gaussian mixture and variational inference."
+ },
+ {
+  "id": 157,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "USSL",
+  "code": "V",
+  "url": "https://researchers.mq.edu.au/en/publications/salient-subsequence-learning-for-time-series-clustering/",
+  "info": "Learns distinctive subsequences using regularization and spectral analysis."
+ },
+ {
+  "id": 158,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "KASBA",
+  "code": "V",
+  "url": "https://arxiv.org/abs/2411.17838",
+  "info": "Estimates representative curves stochastically under the elastic Move-Split-Merge distance."
+ },
+ {
+  "id": 159,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "TADPole",
+  "code": "V",
+  "url": "https://www.cs.ucr.edu/~nbegu001/TADPoleDMKD/",
+  "info": "Finds density peaks while avoiding unnecessary time alignments."
+ },
+ {
+  "id": 160,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "Matrix Profile Communities",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S1474034622002294",
+  "info": "Links similar sequences in a graph and identifies communities."
+ },
+ {
+  "id": 161,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "Fuzzy Short Time Series",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0165011404004579",
+  "info": "Compares slopes across sampling intervals that may be uneven."
+ },
+ {
+  "id": 162,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "ARMA Mixtures, Xiong and Yeung",
+  "code": "V",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0031320304000585",
+  "info": "Groups sequences that share autoregressive and moving-average dynamics."
+ },
+ {
+  "id": 163,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "Random-Effects Regressions, Gaffney and Smyth",
+  "code": "V",
+  "url": "https://proceedings.mlr.press/r4/gaffney03a.html",
+  "info": "Separates the shared shape of curves from individual variation."
+ },
+ {
+  "id": 164,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "Multivariate Clustering by Dynamics",
+  "code": "V+",
+  "url": "https://cdn.aaai.org/AAAI/2000/AAAI00-097.pdf",
+  "info": "Groups sequences with comparable Markov transition patterns."
+ },
+ {
+  "id": 165,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "DP-GP for Structured Time Series",
+  "code": "V",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26353249/",
+  "info": "Groups trajectories through a nonparametric mixture of Gaussian processes."
+ },
+ {
+  "id": 166,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "Bayesian Hierarchical Time Series Clustering",
+  "code": "V",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23565168/",
+  "info": "Merges branches when statistical evidence favors a shared trajectory."
+ },
+ {
+  "id": 167,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "Online Clustering of Processes",
+  "code": "V",
+  "url": "https://proceedings.mlr.press/v22/khaleghi12.html",
+  "info": "Compares sequences through empirical distributions of consecutive blocks."
+ },
+ {
+  "id": 168,
+  "group": "Distributions, curves and time series shapes",
+  "task": "state",
+  "name": "Catch22Clusterer",
+  "code": "V",
+  "url": "https://www.aeon-toolkit.org/en/stable/api_reference/clustering.html",
+  "info": "Groups windows using 22 canonical time series features."
+ },
+ {
+  "id": 169,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "BOCPD",
+  "code": "O",
+  "url": "https://arxiv.org/abs/0710.3742",
+  "info": "Tracks the distribution of time elapsed since the last change."
+ },
+ {
+  "id": 170,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Signature MMD by Issa and Horvath",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2306.15835",
+  "info": "Compares distributions of paths using signatures and kernels."
+ },
+ {
+  "id": 171,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Shewhart",
+  "code": "O",
+  "url": "https://www.itl.nist.gov/div898/handbook/mpc/section2/mpc221.htm",
+  "info": "Flags individual observations outside the control limits."
+ },
+ {
+  "id": 172,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "CUSUM",
+  "code": "O",
+  "url": "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc323.htm",
+  "info": "Accumulates evidence of a persistent shift in the mean."
+ },
+ {
+  "id": 173,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "EWMA",
+  "code": "O",
+  "url": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/ewma.htm",
+  "info": "Weights observations exponentially to detect gradual shifts."
+ },
+ {
+  "id": 174,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Shiryaev-Roberts",
+  "code": "O",
+  "url": "https://cran.r-project.org/web/packages/RegimeChange/readme/README.html",
+  "info": "Sums likelihood ratios across possible starting times for a change."
+ },
+ {
+  "id": 175,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "FMA",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2210.17342",
+  "info": "Accumulates evidence of temporary changes within a finite window."
+ },
+ {
+  "id": 176,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "ADWIN",
+  "code": "O",
+  "url": "https://doi.org/10.1137/1.9781611972771.42",
+  "info": "Compares means within a window whose length adapts to the data."
+ },
+ {
+  "id": 177,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "KSWIN",
+  "code": "O",
+  "url": "https://ugurdar.github.io/datadriftR/reference/KSWIN.html",
+  "info": "Compares return distributions across windows using the Kolmogorov-Smirnov statistic."
+ },
+ {
+  "id": 178,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "FOCuS",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2110.08205",
+  "info": "Uses functional optimization to detect mean shifts of unknown size."
+ },
+ {
+  "id": 179,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "OCD",
+  "code": "O+",
+  "url": "https://academic.oup.com/jrsssb/article/84/1/234/7056123",
+  "info": "Detects shifts in a multivariate mean that affect a few or many components."
+ },
+ {
+  "id": 180,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Gösmann, Stoehr, Heiny and Dette",
+  "code": "O+",
+  "url": "https://arxiv.org/abs/2006.00636",
+  "info": "Monitors multivariate means while accounting for dependence across series and over time."
+ },
+ {
+  "id": 181,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "QT-EWMA",
+  "code": "O+",
+  "url": "https://arxiv.org/abs/2208.14801",
+  "info": "Monitors how often observations fall into the probability regions of a QuantTree."
+ },
+ {
+  "id": 182,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "NEWMA",
+  "code": "O",
+  "url": "https://arxiv.org/abs/1805.08061",
+  "info": "Compares fast and slow moving averages of random features."
+ },
+ {
+  "id": 183,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "MMDEW",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2205.12706",
+  "info": "Compares distributions over windows that grow exponentially in size."
+ },
+ {
+  "id": 184,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Online RFF-MMD",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2505.17789",
+  "info": "Uses random Fourier features to monitor change without a fixed window length."
+ },
+ {
+  "id": 185,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Scan B",
+  "code": "O",
+  "url": "https://arxiv.org/abs/1507.01279",
+  "info": "Compares a recent block with historical blocks using kernel statistics."
+ },
+ {
+  "id": 186,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Online Kernel CUSUM",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2211.15070",
+  "info": "Finds the largest distributional discrepancy across candidate change points."
+ },
+ {
+  "id": 187,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Sequential k-NN",
+  "code": "O",
+  "url": "https://arxiv.org/abs/1604.03611",
+  "info": "Tracks nearest-neighbor relationships across different periods."
+ },
+ {
+  "id": 188,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "NOUGAT",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2002.02704",
+  "info": "Monitors the density ratio between two consecutive periods."
+ },
+ {
+  "id": 189,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Incremental LSDD",
+  "code": "O",
+  "url": "https://ieeexplore.ieee.org/abstract/document/7890493",
+  "info": "Estimates the difference between probability densities incrementally by least squares."
+ },
+ {
+  "id": 190,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "DAWIDD",
+  "code": "O",
+  "url": "https://proceedings.mlr.press/v119/hinder20a.html",
+  "info": "Detects statistical dependence between observations and their timestamps."
+ },
+ {
+  "id": 191,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "PCA-CD",
+  "code": "O+",
+  "url": "https://repository.kaust.edu.sa/bitstreams/ea0d1437-05ac-47ec-a121-919c2cb3ba1b/download",
+  "info": "Compares distributions projected onto principal components."
+ },
+ {
+  "id": 192,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "HDDDM",
+  "code": "O",
+  "url": "https://users.rowan.edu/~polikar/RESEARCH/PUBLICATIONS/cidue11.pdf",
+  "info": "Measures the Hellinger distance between histograms of consecutive blocks."
+ },
+ {
+  "id": 193,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "ClaSS",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2310.20431",
+  "info": "Uses self-supervised classification to compare segments as data arrive."
+ },
+ {
+  "id": 194,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "FLOSS",
+  "code": "O",
+  "url": "https://www.cs.ucr.edu/~eamonn/FLOSS/",
+  "info": "Locates boundaries using links in a matrix profile."
+ },
+ {
+  "id": 195,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "SCUSUM",
+  "code": "O",
+  "url": "https://proceedings.mlr.press/v206/wu23b/wu23b.pdf",
+  "info": "Uses Hyvärinen scores to monitor changes in unnormalized models."
+ },
+ {
+  "id": 196,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Subspace-CUSUM",
+  "code": "O+",
+  "url": "https://doi.org/10.1080/07474946.2020.1823191",
+  "info": "Detects the emergence of a dominant direction in the covariance matrix."
+ },
+ {
+  "id": 197,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Spectral detector by Bao et al.",
+  "code": "O+",
+  "url": "https://arxiv.org/abs/2601.22602",
+  "info": "Tracks changes in covariance through the spectra of successive Fisher matrices."
+ },
+ {
+  "id": 198,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Backward Confidence Sequences",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2302.02544",
+  "info": "Identifies conflicts between confidence intervals calculated in opposite directions."
+ },
+ {
+  "id": 199,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Mixture e-detector",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2203.03532",
+  "info": "Combines statistical evidence sequentially using e-values."
+ },
+ {
+  "id": 200,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Inductive Conformal Martingales",
+  "code": "O",
+  "url": "https://proceedings.mlr.press/v60/volkhonskiy17a.html",
+  "info": "Monitors departures from exchangeability in a sequence of observations."
+ },
+ {
+  "id": 201,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Contrastive detector by Goldman et al.",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2206.10143",
+  "info": "Measures how well a classifier can separate observations on opposite sides of a change."
+ },
+ {
+  "id": 202,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "NN-CUSUM",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2210.17312",
+  "info": "Learns differences between recent observations and a reference sample with a neural network."
+ },
+ {
+  "id": 203,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "PL-CUSUM",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2607.08635",
+  "info": "Tracks changes in topology through features of the persistent Laplacian."
+ },
+ {
+  "id": 204,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "Predictive Rank Martingale",
+  "code": "O",
+  "url": "https://arxiv.org/abs/2609.00536",
+  "info": "Monitors predictive ranks relative to a fixed reference sample."
+ },
+ {
+  "id": 205,
+  "group": "Online change detection",
+  "task": "change",
+  "name": "MOUSSE with sequential detection",
+  "code": "O+",
+  "url": "https://arxiv.org/abs/1208.5062",
+  "info": "The original method tracks changes in multivariate geometry and can handle incomplete observations."
+ },
+ {
+  "id": 206,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "ChangeFinder",
+  "code": "O",
+  "url": "https://fchavelli.github.io/tsseg/detectors/changefinder_online.html",
+  "info": "Uses two successive autoregressive models to distinguish isolated shocks from changes."
+ },
+ {
+  "id": 207,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "kdqTree",
+  "code": "O+",
+  "url": "https://cse.hkust.edu.hk/~yike/datadiff/datadiff.pdf",
+  "info": "Compares frequencies in regions formed through recursive partitioning."
+ },
+ {
+  "id": 208,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "BNDM",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Compares marginal distributions using Bayesian Pólya trees."
+ },
+ {
+  "id": 209,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "CSDDM",
+  "code": "O+",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Monitors clusters formed in principal component space."
+ },
+ {
+  "id": 210,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "D3",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Learns to distinguish recent observations from reference examples."
+ },
+ {
+  "id": 211,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "EDFS",
+  "code": "O+",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Combines votes from tests on random subsets of features without requiring labels."
+ },
+ {
+  "id": 212,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "IBDD",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Measures squared deviations relative to permutations of a reference sample."
+ },
+ {
+  "id": 213,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "NN-DVI",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Compares local densities through nearest-neighbor graphs."
+ },
+ {
+  "id": 214,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "OCDD",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Tracks the frequency of outliers with a one-class model."
+ },
+ {
+  "id": 215,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "SPLL",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Tracks the likelihood of observations under a Gaussian mixture."
+ },
+ {
+  "id": 216,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "UCDD",
+  "code": "O",
+  "url": "https://link.springer.com/article/10.1007/s41060-024-00620-y",
+  "info": "Compares cluster boundaries using the beta distribution."
+ },
+ {
+  "id": 217,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "WATCH",
+  "code": "O+",
+  "url": "https://arxiv.org/abs/2201.07125",
+  "info": "Monitors Wasserstein distance from a reference distribution."
+ },
+ {
+  "id": 218,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "SWCPD",
+  "code": "O+",
+  "url": "https://arxiv.org/abs/2609.24278",
+  "info": "Calibrates adaptive thresholds for Wasserstein distances on random projections."
+ },
+ {
+  "id": 219,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "BinSeg",
+  "code": "P",
+  "url": "https://arxiv.org/html/2611.03039v1#S4.SS1",
+  "info": "Recursively splits a series at the best local change point."
+ },
+ {
+  "id": 220,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "PELT",
+  "code": "P",
+  "url": "https://arxiv.org/html/2611.03039v1#S4.SS1",
+  "info": "Optimizes penalized segmentation by pruning unnecessary candidates."
+ },
+ {
+  "id": 221,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "BottomUp",
+  "code": "P",
+  "url": "https://arxiv.org/html/2611.03039v1#S4.SS1",
+  "info": "Successively merges the most similar adjacent segments."
+ },
+ {
+  "id": 222,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "Window",
+  "code": "P",
+  "url": "https://arxiv.org/html/2611.03039v1#S4.SS1",
+  "info": "Compares the cost of a single segment with the cost of two adjacent windows."
+ },
+ {
+  "id": 223,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "E-Divisive",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1306.4933",
+  "info": "Separates distinct distributions using energy distance."
+ },
+ {
+  "id": 224,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "GGS",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1610.07435",
+  "info": "Uses Gaussian likelihood and regularized covariance estimates to find changes."
+ },
+ {
+  "id": 225,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "IGTS",
+  "code": "P+",
+  "url": "https://arxiv.org/html/2611.03039v1#S4.SS1",
+  "info": "Selects boundaries with the greatest information gain."
+ },
+ {
+  "id": 226,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "ClaSP",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2207.13987",
+  "info": "Finds peaks in a self-supervised classification profile."
+ },
+ {
+  "id": 227,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "TIRE",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2008.09524",
+  "info": "Compares learned representations in the time and frequency domains."
+ },
+ {
+  "id": 228,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "TS-CP²",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2011.14097",
+  "info": "Detects a drop in similarity using contrastive predictive coding."
+ },
+ {
+  "id": 229,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "ESPRESSO",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2008.03230",
+  "info": "Combines subsequence shape with segment entropy."
+ },
+ {
+  "id": 230,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "WBS",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1411.0858",
+  "info": "Searches random intervals for closely spaced changes."
+ },
+ {
+  "id": 231,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "NPID",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2504.21379",
+  "info": "Isolates changes to reduce interference between nearby breaks."
+ },
+ {
+  "id": 232,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "NOT",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1609.00293",
+  "info": "Selects the narrowest interval whose score exceeds a threshold."
+ },
+ {
+  "id": 233,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "SMUCE",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1301.7212",
+  "info": "Minimizes the number of changes compatible with multiscale constraints."
+ },
+ {
+  "id": 234,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "Fused Lasso",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1401.5408",
+  "info": "Penalizes total variation to separate successive levels."
+ },
+ {
+  "id": 235,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "Changeforest",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2205.04997",
+  "info": "Uses random forests to identify distributions that a classifier can distinguish."
+ },
+ {
+  "id": 236,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "Inspect",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/1606.06246",
+  "info": "Finds informative projections when only a few dimensions change."
+ },
+ {
+  "id": 237,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "KCP",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1612.04740",
+  "info": "Optimizes a penalized kernel segmentation criterion."
+ },
+ {
+  "id": 238,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "CPOP",
+  "code": "P",
+  "url": "https://arxiv.org/abs/1701.01672",
+  "info": "Detects slope changes in continuous piecewise linear trends."
+ },
+ {
+  "id": 239,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "iCID",
+  "code": "P",
+  "url": "https://arxiv.org/abs/2212.14630",
+  "info": "Uses isolation kernels to compare time intervals."
+ },
+ {
+  "id": 240,
+  "group": "Distribution shifts and segmentation",
+  "task": "change",
+  "name": "tGLAD",
+  "code": "P+",
+  "url": "https://arxiv.org/abs/2303.11647",
+  "info": "Looks for changes in conditional independence graphs."
+ }
+]

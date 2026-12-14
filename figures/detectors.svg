@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="504" viewBox="0 0 1080 504" role="img" aria-labelledby="tit desc">
+<title id="tit">KCP and BNDM finish less than 0.01 points apart</title>
+<desc id="desc">KCP +0.626%, BNDM +0.617%, E-Divisive +0.564%, HDDDM +0.533%, ClaSS +0.512%</desc>
+<rect x="0" y="0" width="1080" height="504" rx="0" fill="#f7f8f2"/>
+<text x="38" y="44" font-size="17" fill="#006453" font-weight="700" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="1.3">FIG. 05    /    SINGLE-SERIES CHANGES</text>
+<text x="1040" y="44" font-size="17" fill="#465f59" font-weight="400" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">2023–2026</text>
+<text x="36" y="101" font-size="42" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="-1.2">KCP and BNDM finish less than 0.01 points apart</text>
+<line x1="38" x2="1042" y1="127" y2="127" stroke="#d1dcd4" stroke-width="2"/>
+<text x="38" y="162" font-size="16" fill="#465f59" font-weight="700" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">RANK</text>
+<text x="110" y="162" font-size="16" fill="#465f59" font-weight="700" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">METHOD</text>
+<text x="1042" y="162" font-size="16" fill="#465f59" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">SCORE</text>
+<text x="400" y="162" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">0</text>
+<line x1="400" x2="400" y1="179" y2="424" stroke="#465f59" stroke-width="1.8"/>
+<text x="553.2307692307693" y="162" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">0.2%</text>
+<line x1="553.2307692307693" x2="553.2307692307693" y1="179" y2="424" stroke="#d1dcd4" stroke-width="1"/>
+<text x="706.4615384615385" y="162" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">0.4%</text>
+<line x1="706.4615384615385" x2="706.4615384615385" y1="179" y2="424" stroke="#d1dcd4" stroke-width="1"/>
+<text x="859.6923076923076" y="162" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">0.6%</text>
+<line x1="859.6923076923076" x2="859.6923076923076" y1="179" y2="424" stroke="#d1dcd4" stroke-width="1"/>
+<text x="38" y="208" font-size="20" fill="#465f59" font-weight="400" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">01</text>
+<text x="110" y="209" font-size="22" fill="#0b322e" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">KCP</text>
+<rect x="400" y="189" width="479.77" height="24" rx="3" fill="#006453"/>
+<text x="1042" y="208" font-size="21" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.626%</text>
+<text x="38" y="260" font-size="20" fill="#465f59" font-weight="400" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">02</text>
+<text x="110" y="261" font-size="22" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">BNDM</text>
+<rect x="400" y="241" width="472.62" height="24" rx="3" fill="#305875"/>
+<text x="1042" y="260" font-size="21" fill="#305875" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.617%</text>
+<text x="38" y="312" font-size="20" fill="#465f59" font-weight="400" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">03</text>
+<text x="110" y="313" font-size="22" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">E-Divisive</text>
+<rect x="400" y="293" width="431.78" height="24" rx="3" fill="#305875"/>
+<text x="1042" y="312" font-size="21" fill="#305875" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.564%</text>
+<text x="38" y="364" font-size="20" fill="#465f59" font-weight="400" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">04</text>
+<text x="110" y="365" font-size="22" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">HDDDM</text>
+<rect x="400" y="345" width="408.63" height="24" rx="3" fill="#305875"/>
+<text x="1042" y="364" font-size="21" fill="#305875" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.533%</text>
+<text x="38" y="416" font-size="20" fill="#465f59" font-weight="400" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">05</text>
+<text x="110" y="417" font-size="22" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">ClaSS</text>
+<rect x="400" y="397" width="391.98" height="24" rx="3" fill="#305875"/>
+<text x="1042" y="416" font-size="21" fill="#305875" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.512%</text>
+<line x1="38" x2="1042" y1="443" y2="443" stroke="#d1dcd4" stroke-width="2"/>
+<text x="38" y="480" font-size="18" fill="#465f59" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Top five of 57 change detectors. Scores measure the reduction in CRPS after segmenting the series.</text>
+</svg>

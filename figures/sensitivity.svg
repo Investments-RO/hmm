@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="740" viewBox="0 0 1080 740" role="img" aria-labelledby="tit desc">
+<title id="tit">Gaussian HMM minus binomial MSM</title>
+<desc id="desc">All eight +0.109. Excl. EWU +0.159. Excl. EWZ +0.234. Excl. HYG −0.188. Excl. TIP +0.150. Excl. FXC +0.097. Excl. FXA −0.075. Excl. DBA +0.369. Excl. CPER +0.128</desc>
+<rect x="0" y="0" width="1080" height="740" rx="0" fill="#f7f8f2"/>
+<text x="38" y="44" font-size="17" fill="#006453" font-weight="700" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="1.3">FIG. 03    /    LEAVE-ONE-OUT ANALYSIS</text>
+<text x="1040" y="44" font-size="17" fill="#465f59" font-weight="400" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">2023–2026</text>
+<text x="36" y="101" font-size="42" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="-1.2">Two of eight exclusions change the leader</text>
+<line x1="38" x2="1042" y1="127" y2="127" stroke="#d1dcd4" stroke-width="2"/>
+<text x="40" y="166" font-size="16" fill="#465f59" font-weight="700" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">SAMPLE</text>
+<text x="285" y="166" font-size="17" fill="#305875" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">MSM</text>
+<text x="410" y="166" font-size="17" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">HMM</text>
+<text x="730" y="166" font-size="16" fill="#465f59" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">HMM LEAD IN PERCENTAGE POINTS</text>
+<line x1="570.8" x2="570.8" y1="193" y2="630" stroke="#d1dcd4" stroke-width="1"/>
+<text x="570.8" y="655" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">−0.1</text>
+<line x1="652" x2="652" y1="193" y2="630" stroke="#465f59" stroke-width="1.8"/>
+<text x="652" y="655" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">0.0</text>
+<line x1="733.2" x2="733.2" y1="193" y2="630" stroke="#d1dcd4" stroke-width="1"/>
+<text x="733.2" y="655" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.1</text>
+<line x1="814.4" x2="814.4" y1="193" y2="630" stroke="#d1dcd4" stroke-width="1"/>
+<text x="814.4" y="655" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.2</text>
+<line x1="895.6" x2="895.6" y1="193" y2="630" stroke="#d1dcd4" stroke-width="1"/>
+<text x="895.6" y="655" font-size="16" fill="#465f59" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.3</text>
+<text x="38" y="220" font-size="21" fill="#0b322e" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">All eight</text>
+<text x="285" y="220" font-size="20" fill="#305875" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.115%</text>
+<text x="410" y="220" font-size="20" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.224%</text>
+<line x1="652" x2="740.6221431811371" y1="213" y2="213" stroke="#006453" stroke-width="4"/>
+<circle cx="740.6221431811371" cy="213" r="7" fill="#006453"/>
+<text x="1040" y="220" font-size="20" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.109</text>
+<line x1="38" x2="1042" y1="237" y2="237" stroke="#d1dcd4" stroke-width="1"/>
+<text x="38" y="269" font-size="21" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. EWU</text>
+<text x="285" y="269" font-size="20" fill="#305875" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.030%</text>
+<text x="410" y="269" font-size="20" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.189%</text>
+<line x1="652" x2="781.2032713916868" y1="262" y2="262" stroke="#006453" stroke-width="4"/>
+<circle cx="781.2032713916868" cy="262" r="7" fill="#006453"/>
+<text x="1040" y="269" font-size="20" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.159</text>
+<text x="38" y="318" font-size="21" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. EWZ</text>
+<text x="285" y="318" font-size="20" fill="#305875" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.073%</text>
+<text x="410" y="318" font-size="20" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.307%</text>
+<line x1="652" x2="841.8527846778105" y1="311" y2="311" stroke="#006453" stroke-width="4"/>
+<circle cx="841.8527846778105" cy="311" r="7" fill="#006453"/>
+<text x="1040" y="318" font-size="20" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.234</text>
+<text x="38" y="367" font-size="21" fill="#0b322e" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. HYG</text>
+<text x="285" y="367" font-size="20" fill="#305875" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.043%</text>
+<text x="410" y="367" font-size="20" fill="#006453" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">0.855%</text>
+<line x1="652" x2="499.2005541823828" y1="360" y2="360" stroke="#305875" stroke-width="4"/>
+<circle cx="499.2005541823828" cy="360" r="7" fill="#305875"/>
+<text x="1040" y="367" font-size="20" fill="#305875" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">−0.188</text>
+<text x="38" y="416" font-size="21" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. TIP</text>
+<text x="285" y="416" font-size="20" fill="#305875" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.140%</text>
+<text x="410" y="416" font-size="20" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.290%</text>
+<line x1="652" x2="773.5642440946546" y1="409" y2="409" stroke="#006453" stroke-width="4"/>
+<circle cx="773.5642440946546" cy="409" r="7" fill="#006453"/>
+<text x="1040" y="416" font-size="20" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.150</text>
+<text x="38" y="465" font-size="21" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. FXC</text>
+<text x="285" y="465" font-size="20" fill="#305875" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.193%</text>
+<text x="410" y="465" font-size="20" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.290%</text>
+<line x1="652" x2="730.8684553653438" y1="458" y2="458" stroke="#006453" stroke-width="4"/>
+<circle cx="730.8684553653438" cy="458" r="7" fill="#006453"/>
+<text x="1040" y="465" font-size="20" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.097</text>
+<text x="38" y="514" font-size="21" fill="#0b322e" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. FXA</text>
+<text x="285" y="514" font-size="20" fill="#305875" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.389%</text>
+<text x="410" y="514" font-size="20" fill="#006453" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.314%</text>
+<line x1="652" x2="591.231616797922" y1="507" y2="507" stroke="#305875" stroke-width="4"/>
+<circle cx="591.231616797922" cy="507" r="7" fill="#305875"/>
+<text x="1040" y="514" font-size="20" fill="#305875" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">−0.075</text>
+<text x="38" y="563" font-size="21" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. DBA</text>
+<text x="285" y="563" font-size="20" fill="#305875" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">0.927%</text>
+<text x="410" y="563" font-size="20" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.296%</text>
+<line x1="652" x2="951.3432988792774" y1="556" y2="556" stroke="#006453" stroke-width="4"/>
+<circle cx="951.3432988792774" cy="556" r="7" fill="#006453"/>
+<text x="1040" y="563" font-size="20" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.369</text>
+<text x="38" y="612" font-size="21" fill="#0b322e" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Excl. CPER</text>
+<text x="285" y="612" font-size="20" fill="#305875" font-weight="400" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.124%</text>
+<text x="410" y="612" font-size="20" fill="#006453" font-weight="700" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">1.252%</text>
+<line x1="652" x2="755.7129200600202" y1="605" y2="605" stroke="#006453" stroke-width="4"/>
+<circle cx="755.7129200600202" cy="605" r="7" fill="#006453"/>
+<text x="1040" y="612" font-size="20" fill="#006453" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0">+0.128</text>
+<line x1="38" x2="1042" y1="679" y2="679" stroke="#d1dcd4" stroke-width="2"/>
+<text x="38" y="716" font-size="18" fill="#465f59" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Binomial MSM leads left of zero. The Gaussian HMM leads on the right. All settings stay fixed.</text>
+</svg>
